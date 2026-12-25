@@ -1,0 +1,1501 @@
+seed,when,ever,kept,first,tries,reasons,claims_done
+6000,gripper,False,False,-1,4,dropped time missed,False
+6001,gripper,True,True,317,1,,True
+6002,gripper,True,True,356,1,,True
+6003,gripper,True,True,283,1,,True
+6004,gripper,True,True,477,2,missed,True
+6005,gripper,True,True,277,1,,True
+6006,gripper,True,True,282,1,,True
+6007,gripper,True,True,288,1,,True
+6008,gripper,True,True,283,1,,True
+6009,gripper,True,True,305,1,,True
+6010,gripper,True,True,996,4,dropped dropped missed,True
+6011,gripper,True,True,257,1,,True
+6012,gripper,True,True,313,1,,True
+6013,gripper,True,True,275,1,,True
+6014,gripper,True,True,326,1,,True
+6015,gripper,True,True,294,1,,True
+6016,gripper,True,True,242,1,,True
+6017,gripper,True,True,281,1,,True
+6018,gripper,True,True,317,1,,True
+6019,gripper,True,True,335,1,,True
+6020,gripper,True,True,283,1,,True
+6021,gripper,True,True,286,1,,True
+6022,gripper,True,True,293,1,,True
+6023,gripper,True,True,269,1,,True
+6024,gripper,True,True,337,1,,True
+6025,gripper,False,False,-1,6,missed missed missed missed missed,False
+6026,gripper,True,True,272,1,,True
+6027,gripper,True,True,277,1,,True
+6028,gripper,True,True,292,1,,True
+6029,gripper,True,True,266,1,,True
+6030,gripper,True,True,515,2,missed,True
+6031,gripper,True,True,330,1,,True
+6032,gripper,True,True,322,1,,True
+6033,gripper,True,True,275,1,,True
+6034,gripper,True,True,243,1,,True
+6035,gripper,True,True,280,1,,True
+6036,gripper,True,True,316,1,,True
+6037,gripper,True,True,301,1,,True
+6038,gripper,True,True,297,1,,True
+6039,gripper,True,True,248,1,,True
+6040,gripper,True,True,272,1,,True
+6041,gripper,True,True,260,1,,True
+6042,gripper,True,True,267,1,,True
+6043,gripper,True,True,291,1,,True
+6044,gripper,True,True,288,1,,True
+6045,gripper,True,True,969,4,missed missed missed,True
+6046,gripper,True,True,299,1,,True
+6047,gripper,True,True,301,1,,True
+6048,gripper,True,True,286,1,,True
+6049,gripper,True,True,302,1,,True
+6050,gripper,True,True,282,1,,True
+6051,gripper,True,True,299,1,,True
+6052,gripper,True,True,304,1,,True
+6053,gripper,True,True,300,1,,True
+6054,gripper,True,True,303,1,,True
+6055,gripper,True,True,272,1,,True
+6056,gripper,True,True,292,1,,True
+6057,gripper,True,True,280,1,,True
+6058,gripper,True,True,267,1,,True
+6059,gripper,True,True,245,1,,True
+6060,gripper,True,True,325,1,,True
+6061,gripper,True,True,324,1,,True
+6062,gripper,True,True,278,1,,True
+6063,gripper,True,True,288,1,,True
+6064,gripper,True,True,313,1,,True
+6065,gripper,True,True,279,1,,True
+6066,gripper,True,True,287,1,,True
+6067,gripper,True,True,1083,4,dropped dropped missed,True
+6068,gripper,True,True,242,1,,True
+6069,gripper,True,True,611,2,dropped,True
+6070,gripper,True,True,280,1,,True
+6071,gripper,True,True,267,1,,True
+6072,gripper,True,True,291,1,,True
+6073,gripper,True,True,300,1,,True
+6074,gripper,True,True,258,1,,True
+6075,gripper,True,True,281,1,,True
+6076,gripper,True,True,258,1,,True
+6077,gripper,True,False,389,4,missed missed time,False
+6078,gripper,True,True,328,1,,True
+6079,gripper,True,True,283,1,,True
+6080,gripper,True,True,310,1,,True
+6081,gripper,True,True,286,1,,True
+6082,gripper,True,True,279,1,,True
+6083,gripper,True,True,356,1,,True
+6084,gripper,True,True,481,2,missed,True
+6085,gripper,True,True,471,2,missed,True
+6086,gripper,True,True,291,1,,True
+6087,gripper,True,True,287,1,,True
+6088,gripper,True,True,278,1,,True
+6089,gripper,True,True,276,1,,True
+6090,gripper,True,True,263,1,,True
+6091,gripper,True,True,264,1,,True
+6092,gripper,True,True,325,1,,True
+6093,gripper,True,True,300,1,,True
+6094,gripper,True,True,270,1,,True
+6095,gripper,False,False,-1,5,dropped missed missed missed,False
+6096,gripper,True,True,268,1,,True
+6097,gripper,True,True,294,1,,True
+6098,gripper,True,True,276,1,,True
+6099,gripper,True,True,262,1,,True
+6100,gripper,True,True,279,1,,True
+6101,gripper,True,True,272,1,,True
+6102,gripper,True,True,294,1,,True
+6103,gripper,True,True,291,1,,True
+6104,gripper,True,True,248,1,,True
+6105,gripper,True,True,284,1,,True
+6106,gripper,True,True,298,1,,True
+6107,gripper,True,True,288,1,,True
+6108,gripper,True,True,302,1,,True
+6109,gripper,True,True,544,2,dropped,True
+6110,gripper,True,True,292,1,,True
+6111,gripper,True,True,262,1,,True
+6112,gripper,True,True,271,1,,True
+6113,gripper,True,True,281,1,,True
+6114,gripper,True,True,302,1,,True
+6115,gripper,True,True,314,1,,True
+6116,gripper,True,True,224,1,,True
+6117,gripper,True,True,509,2,dropped,True
+6118,gripper,True,True,320,1,,True
+6119,gripper,False,False,-1,6,dropped missed dropped missed missed,False
+6120,gripper,True,True,312,1,,True
+6121,gripper,True,True,656,2,missed,True
+6122,gripper,False,False,-1,5,missed missed missed missed,False
+6123,gripper,True,True,284,1,,True
+6124,gripper,True,True,1036,4,dropped missed dropped,True
+6125,gripper,True,True,269,1,,True
+6126,gripper,False,False,-1,5,missed dropped dropped missed,False
+6127,gripper,True,True,515,2,missed,True
+6128,gripper,True,True,279,1,,True
+6129,gripper,True,True,276,1,,True
+6130,gripper,True,True,288,1,,True
+6131,gripper,True,True,295,1,,True
+6132,gripper,True,True,287,1,,True
+6133,gripper,True,True,343,1,,True
+6134,gripper,True,True,253,1,,True
+6135,gripper,True,True,278,1,,True
+6136,gripper,True,True,290,1,,True
+6137,gripper,True,True,280,1,,True
+6138,gripper,True,True,270,1,,True
+6139,gripper,True,True,507,2,missed,True
+6140,gripper,True,True,321,1,,True
+6141,gripper,True,True,269,1,,True
+6142,gripper,True,True,326,1,,True
+6143,gripper,True,True,291,1,,True
+6144,gripper,True,True,313,1,,True
+6145,gripper,True,True,587,2,missed,True
+6146,gripper,True,True,266,1,,True
+6147,gripper,True,True,362,2,time,True
+6148,gripper,True,True,766,3,dropped dropped,True
+6149,gripper,False,False,-1,5,dropped dropped missed missed,False
+6150,gripper,True,True,318,1,,True
+6151,gripper,True,True,251,1,,True
+6152,gripper,True,True,307,1,,True
+6153,gripper,True,True,288,1,,True
+6154,gripper,True,True,292,1,,True
+6155,gripper,True,True,295,1,,True
+6156,gripper,True,True,488,2,missed,True
+6157,gripper,True,True,227,1,,True
+6158,gripper,True,True,284,1,,True
+6159,gripper,False,False,-1,4,missed dropped missed,False
+6160,gripper,True,True,455,2,missed,True
+6161,gripper,True,True,317,1,,True
+6162,gripper,False,False,-1,5,dropped missed missed missed,False
+6163,gripper,True,True,308,1,,True
+6164,gripper,True,True,274,1,,True
+6165,gripper,True,True,279,1,,True
+6166,gripper,True,True,281,1,,True
+6167,gripper,True,True,313,1,,True
+6168,gripper,True,True,281,1,,True
+6169,gripper,True,True,296,1,,True
+6170,gripper,False,False,-1,5,dropped missed missed missed,False
+6171,gripper,True,True,280,1,,True
+6172,gripper,True,True,292,1,,True
+6173,gripper,True,True,241,1,,True
+6174,gripper,True,True,318,1,,True
+6175,gripper,True,True,338,1,,True
+6176,gripper,True,True,292,1,,True
+6177,gripper,True,True,278,1,,True
+6178,gripper,True,True,951,4,missed missed missed,True
+6179,gripper,True,True,278,1,,True
+6180,gripper,True,True,703,3,missed dropped,True
+6181,gripper,True,True,294,1,,True
+6182,gripper,True,True,293,1,,True
+6183,gripper,True,True,295,1,,True
+6184,gripper,True,True,245,1,,True
+6185,gripper,True,True,299,1,,True
+6186,gripper,True,True,286,1,,True
+6187,gripper,True,True,323,1,,True
+6188,gripper,True,True,281,1,,True
+6189,gripper,True,True,285,1,,True
+6190,gripper,True,True,296,1,,True
+6191,gripper,True,True,290,1,,True
+6192,gripper,True,True,294,1,,True
+6193,gripper,True,True,287,1,,True
+6194,gripper,False,False,-1,5,missed dropped dropped missed,False
+6195,gripper,True,True,277,1,,True
+6196,gripper,True,True,271,1,,True
+6197,gripper,True,True,296,1,,True
+6198,gripper,False,False,-1,6,dropped missed dropped dropped missed,False
+6199,gripper,True,True,530,2,dropped,True
+6200,gripper,True,True,318,1,,True
+6201,gripper,True,True,287,1,,True
+6202,gripper,True,True,304,1,,True
+6203,gripper,True,True,274,1,,True
+6204,gripper,True,True,278,1,,True
+6205,gripper,True,True,323,1,,True
+6206,gripper,True,True,282,1,,True
+6207,gripper,True,True,303,1,,True
+6208,gripper,True,True,294,1,,True
+6209,gripper,True,True,626,2,missed,True
+6210,gripper,True,True,294,1,,True
+6211,gripper,True,True,368,1,,True
+6212,gripper,True,True,247,1,,True
+6213,gripper,True,True,283,1,,True
+6214,gripper,True,True,287,1,,True
+6215,gripper,True,False,239,5,dropped dropped dropped missed,False
+6216,gripper,True,True,291,1,,True
+6217,gripper,True,True,271,1,,True
+6218,gripper,True,True,273,1,,True
+6219,gripper,True,True,289,1,,True
+6220,gripper,True,True,322,1,,True
+6221,gripper,True,True,297,1,,True
+6222,gripper,True,True,299,1,,True
+6223,gripper,True,True,280,1,,True
+6224,gripper,True,True,360,1,,True
+6225,gripper,True,True,298,1,,True
+6226,gripper,True,True,304,1,,True
+6227,gripper,False,False,-1,6,missed missed dropped missed dropped,False
+6228,gripper,True,True,534,2,missed,True
+6229,gripper,True,True,237,1,,True
+6230,gripper,True,True,269,1,,True
+6231,gripper,True,True,297,1,,True
+6232,gripper,True,True,325,1,,True
+6233,gripper,True,True,267,1,,True
+6234,gripper,True,True,299,1,,True
+6235,gripper,True,True,329,1,,True
+6236,gripper,True,True,292,1,,True
+6237,gripper,True,True,294,1,,True
+6238,gripper,True,True,309,1,,True
+6239,gripper,True,True,253,1,,True
+6240,gripper,True,True,291,1,,True
+6241,gripper,True,True,279,1,,True
+6242,gripper,True,True,312,1,,True
+6243,gripper,True,True,272,1,,True
+6244,gripper,True,True,281,1,,True
+6245,gripper,False,False,-1,5,missed missed missed missed,False
+6246,gripper,True,True,325,1,,True
+6247,gripper,True,True,330,1,,True
+6248,gripper,True,True,269,1,,True
+6249,gripper,True,False,373,5,time missed dropped missed,False
+6250,gripper,True,True,271,1,,True
+6251,gripper,True,True,337,1,,True
+6252,gripper,True,True,260,1,,True
+6253,gripper,True,True,310,1,,True
+6254,gripper,True,True,265,1,,True
+6255,gripper,False,False,-1,5,dropped dropped missed dropped,False
+6256,gripper,True,True,720,3,missed missed,True
+6257,gripper,True,True,261,1,,True
+6258,gripper,True,True,289,1,,True
+6259,gripper,True,True,276,1,,True
+6260,gripper,True,True,275,1,,True
+6261,gripper,True,True,280,1,,True
+6262,gripper,True,True,323,1,,True
+6263,gripper,True,True,302,1,,True
+6264,gripper,True,True,304,1,,True
+6265,gripper,True,True,1122,4,missed missed dropped,True
+6266,gripper,True,True,261,1,,True
+6267,gripper,True,True,291,1,,True
+6268,gripper,True,True,520,2,missed,True
+6269,gripper,True,True,268,1,,True
+6270,gripper,True,True,535,2,dropped,True
+6271,gripper,True,True,284,1,,True
+6272,gripper,True,True,751,3,missed missed,True
+6273,gripper,True,True,296,1,,True
+6274,gripper,True,False,1156,4,dropped missed missed,False
+6275,gripper,True,True,296,1,,True
+6276,gripper,True,True,280,1,,True
+6277,gripper,True,True,299,1,,True
+6278,gripper,True,True,292,1,,True
+6279,gripper,False,False,-1,6,dropped dropped missed dropped dropped,False
+6280,gripper,True,True,295,1,,True
+6281,gripper,True,True,258,1,,True
+6282,gripper,True,True,524,2,missed,True
+6283,gripper,True,True,543,2,missed,True
+6284,gripper,True,True,263,1,,True
+6285,gripper,True,True,302,1,,True
+6286,gripper,True,True,523,2,dropped,True
+6287,gripper,True,False,766,5,dropped missed dropped dropped,False
+6288,gripper,True,True,296,1,,True
+6289,gripper,True,True,262,1,,True
+6290,gripper,True,True,238,1,,True
+6291,gripper,True,True,497,2,dropped,True
+6292,gripper,True,True,238,1,,True
+6293,gripper,True,True,296,1,,True
+6294,gripper,True,True,261,1,,True
+6295,gripper,True,True,294,1,,True
+6296,gripper,True,True,280,1,,True
+6297,gripper,True,True,293,1,,True
+6298,gripper,True,True,274,1,,True
+6299,gripper,True,True,266,1,,True
+6300,gripper,True,True,267,1,,True
+6301,gripper,True,False,537,4,dropped missed dropped,False
+6302,gripper,True,True,295,1,,True
+6303,gripper,True,True,289,1,,True
+6304,gripper,True,True,282,1,,True
+6305,gripper,True,True,255,1,,True
+6306,gripper,True,True,274,1,,True
+6307,gripper,True,True,276,1,,True
+6308,gripper,True,True,526,2,missed,True
+6309,gripper,True,True,257,1,,True
+6310,gripper,False,False,-1,5,missed dropped missed dropped,False
+6311,gripper,True,True,315,1,,True
+6312,gripper,True,True,287,1,,True
+6313,gripper,True,True,262,1,,True
+6314,gripper,True,True,282,1,,True
+6315,gripper,True,True,288,1,,True
+6316,gripper,True,True,245,1,,True
+6317,gripper,True,True,499,2,dropped,True
+6318,gripper,True,True,509,2,dropped,True
+6319,gripper,True,True,285,1,,True
+6320,gripper,True,True,276,1,,True
+6321,gripper,True,True,532,2,dropped,True
+6322,gripper,True,True,281,1,,True
+6323,gripper,True,True,277,1,,True
+6324,gripper,True,True,260,1,,True
+6325,gripper,True,True,279,1,,True
+6326,gripper,True,True,290,1,,True
+6327,gripper,True,True,314,1,,True
+6328,gripper,True,True,282,1,,True
+6329,gripper,True,True,272,1,,True
+6330,gripper,True,True,296,1,,True
+6331,gripper,True,True,515,2,missed,True
+6332,gripper,True,True,267,1,,True
+6333,gripper,True,True,300,1,,True
+6334,gripper,True,True,315,1,,True
+6335,gripper,True,True,296,1,,True
+6336,gripper,True,True,282,1,,True
+6337,gripper,True,True,472,2,missed,True
+6338,gripper,True,True,264,1,,True
+6339,gripper,True,True,264,1,,True
+6340,gripper,True,True,284,1,,True
+6341,gripper,True,True,240,1,,True
+6342,gripper,True,True,1053,4,missed missed missed,True
+6343,gripper,True,True,270,1,,True
+6344,gripper,True,True,288,1,,True
+6345,gripper,True,True,294,1,,True
+6346,gripper,True,True,279,1,,True
+6347,gripper,True,True,324,1,,True
+6348,gripper,True,True,323,1,,True
+6349,gripper,True,True,321,1,,True
+6350,gripper,True,True,267,1,,True
+6351,gripper,True,True,252,1,,True
+6352,gripper,True,True,318,1,,True
+6353,gripper,True,True,534,2,missed,True
+6354,gripper,True,True,295,1,,True
+6355,gripper,True,True,515,2,missed,True
+6356,gripper,True,True,269,1,,True
+6357,gripper,True,True,305,1,,True
+6358,gripper,True,True,317,1,,True
+6359,gripper,True,True,501,2,dropped,True
+6360,gripper,True,True,304,1,,True
+6361,gripper,True,True,253,1,,True
+6362,gripper,True,True,292,1,,True
+6363,gripper,False,False,-1,4,missed time dropped,False
+6364,gripper,True,True,292,1,,True
+6365,gripper,True,True,292,1,,True
+6366,gripper,True,True,266,1,,True
+6367,gripper,True,True,263,1,,True
+6368,gripper,True,True,525,2,dropped,True
+6369,gripper,True,True,284,1,,True
+6370,gripper,True,True,298,1,,True
+6371,gripper,True,True,297,1,,True
+6372,gripper,True,True,241,1,,True
+6373,gripper,True,True,289,1,,True
+6374,gripper,True,True,269,1,,True
+6375,gripper,True,True,261,1,,True
+6376,gripper,True,True,285,1,,True
+6377,gripper,True,True,893,4,missed dropped dropped,True
+6378,gripper,True,True,285,1,,True
+6379,gripper,True,True,301,1,,True
+6380,gripper,True,True,302,1,,True
+6381,gripper,True,True,302,1,,True
+6382,gripper,True,True,308,1,,True
+6383,gripper,True,True,293,1,,True
+6384,gripper,True,True,270,1,,True
+6385,gripper,True,True,273,1,,True
+6386,gripper,True,True,316,1,,True
+6387,gripper,True,True,266,1,,True
+6388,gripper,False,False,-1,4,dropped time missed,False
+6389,gripper,False,False,-1,5,time missed missed missed,False
+6390,gripper,True,True,286,1,,True
+6391,gripper,True,True,295,1,,True
+6392,gripper,True,True,288,1,,True
+6393,gripper,True,True,330,1,,True
+6394,gripper,True,True,500,2,missed,True
+6395,gripper,True,True,277,1,,True
+6396,gripper,True,True,294,1,,True
+6397,gripper,True,True,299,1,,True
+6398,gripper,True,True,302,1,,True
+6399,gripper,True,True,233,1,,True
+6400,gripper,True,True,289,1,,True
+6401,gripper,True,True,261,1,,True
+6402,gripper,True,True,291,1,,True
+6403,gripper,True,True,296,1,,True
+6404,gripper,True,True,279,1,,True
+6405,gripper,True,True,278,1,,True
+6406,gripper,True,True,266,1,,True
+6407,gripper,True,True,276,1,,True
+6408,gripper,True,True,268,1,,True
+6409,gripper,True,True,468,2,dropped,True
+6410,gripper,True,True,268,1,,True
+6411,gripper,True,True,278,1,,True
+6412,gripper,True,True,289,1,,True
+6413,gripper,True,True,296,1,,True
+6414,gripper,True,True,507,2,dropped,True
+6415,gripper,True,True,502,2,missed,True
+6416,gripper,True,True,287,1,,True
+6417,gripper,True,True,295,1,,True
+6418,gripper,True,True,294,1,,True
+6419,gripper,True,True,286,1,,True
+6420,gripper,True,True,287,1,,True
+6421,gripper,True,True,294,1,,True
+6422,gripper,True,True,533,2,missed,True
+6423,gripper,True,True,276,1,,True
+6424,gripper,True,True,628,2,dropped,True
+6425,gripper,True,True,258,1,,True
+6426,gripper,True,True,288,1,,True
+6427,gripper,True,True,288,1,,True
+6428,gripper,True,True,258,1,,True
+6429,gripper,True,True,283,1,,True
+6430,gripper,True,True,297,1,,True
+6431,gripper,True,True,274,1,,True
+6432,gripper,True,True,230,1,,True
+6433,gripper,True,True,239,1,,True
+6434,gripper,True,True,698,4,missed missed dropped,True
+6435,gripper,True,True,288,1,,True
+6436,gripper,True,True,721,3,missed dropped,True
+6437,gripper,True,True,271,1,,True
+6438,gripper,True,True,323,1,,True
+6439,gripper,True,True,304,1,,True
+6440,gripper,True,True,295,1,,True
+6441,gripper,True,True,280,1,,True
+6442,gripper,False,False,-1,6,missed dropped dropped dropped missed,False
+6443,gripper,True,True,300,1,,True
+6444,gripper,True,True,284,1,,True
+6445,gripper,True,True,297,1,,True
+6446,gripper,True,True,533,2,missed,True
+6447,gripper,False,False,-1,4,dropped missed missed,False
+6448,gripper,True,True,306,1,,True
+6449,gripper,True,True,588,2,time,True
+6450,gripper,True,True,248,1,,True
+6451,gripper,True,True,364,1,,True
+6452,gripper,True,True,757,2,dropped,True
+6453,gripper,False,False,-1,5,missed dropped dropped dropped,False
+6454,gripper,True,True,287,1,,True
+6455,gripper,True,True,258,1,,True
+6456,gripper,True,True,284,1,,True
+6457,gripper,True,True,297,1,,True
+6458,gripper,True,True,300,1,,True
+6459,gripper,True,True,342,1,,True
+6460,gripper,True,True,767,3,missed missed,True
+6461,gripper,True,True,282,1,,True
+6462,gripper,False,False,-1,5,dropped missed missed missed,False
+6463,gripper,True,True,340,1,,True
+6464,gripper,True,True,259,1,,True
+6465,gripper,True,True,820,3,missed dropped,True
+6466,gripper,True,True,283,1,,True
+6467,gripper,True,True,247,1,,True
+6468,gripper,False,False,-1,5,missed missed dropped dropped,False
+6469,gripper,True,True,266,1,,True
+6470,gripper,True,True,269,1,,True
+6471,gripper,True,False,297,5,dropped dropped missed missed,False
+6472,gripper,True,True,278,1,,True
+6473,gripper,True,True,311,1,,True
+6474,gripper,True,True,291,1,,True
+6475,gripper,True,True,299,1,,True
+6476,gripper,True,True,285,1,,True
+6477,gripper,True,True,296,1,,True
+6478,gripper,True,True,292,1,,True
+6479,gripper,True,True,295,1,,True
+6480,gripper,True,True,278,1,,True
+6481,gripper,True,True,291,1,,True
+6482,gripper,True,True,285,1,,True
+6483,gripper,True,True,296,1,,True
+6484,gripper,True,True,262,1,,True
+6485,gripper,True,True,306,1,,True
+6486,gripper,True,True,290,1,,True
+6487,gripper,True,True,307,1,,True
+6488,gripper,True,True,250,1,,True
+6489,gripper,True,True,283,1,,True
+6490,gripper,True,True,255,1,,True
+6491,gripper,True,True,312,1,,True
+6492,gripper,True,True,510,2,missed,True
+6493,gripper,True,False,532,4,dropped missed dropped,False
+6494,gripper,False,False,-1,5,dropped missed missed missed,False
+6495,gripper,True,True,322,1,,True
+6496,gripper,True,True,351,1,,True
+6497,gripper,True,True,267,1,,True
+6498,gripper,False,False,-1,5,dropped missed dropped missed,False
+6499,gripper,True,True,248,1,,True
+6000,never,False,False,-1,1,,False
+6001,never,True,True,317,1,,False
+6002,never,True,True,356,1,,False
+6003,never,True,True,283,1,,False
+6004,never,False,False,-1,1,,False
+6005,never,True,True,277,1,,False
+6006,never,True,True,282,1,,False
+6007,never,True,True,288,1,,False
+6008,never,True,True,283,1,,False
+6009,never,True,True,305,1,,False
+6010,never,False,False,-1,1,,False
+6011,never,True,True,257,1,,False
+6012,never,True,True,313,1,,False
+6013,never,True,True,275,1,,False
+6014,never,True,True,326,1,,False
+6015,never,True,True,294,1,,False
+6016,never,True,True,242,1,,False
+6017,never,True,True,281,1,,False
+6018,never,True,True,317,1,,False
+6019,never,True,True,335,1,,False
+6020,never,True,True,283,1,,False
+6021,never,True,True,286,1,,False
+6022,never,True,True,293,1,,False
+6023,never,True,True,269,1,,False
+6024,never,True,True,337,1,,False
+6025,never,False,False,-1,1,,False
+6026,never,True,True,272,1,,False
+6027,never,True,True,277,1,,False
+6028,never,True,True,292,1,,False
+6029,never,True,True,266,1,,False
+6030,never,False,False,-1,1,,False
+6031,never,True,True,330,1,,False
+6032,never,True,True,322,1,,False
+6033,never,True,True,275,1,,False
+6034,never,True,True,243,1,,False
+6035,never,True,True,280,1,,False
+6036,never,True,False,316,1,,False
+6037,never,True,True,301,1,,False
+6038,never,True,True,297,1,,False
+6039,never,True,True,248,1,,False
+6040,never,True,True,272,1,,False
+6041,never,True,True,260,1,,False
+6042,never,True,True,267,1,,False
+6043,never,True,True,291,1,,False
+6044,never,True,True,288,1,,False
+6045,never,False,False,-1,1,,False
+6046,never,True,True,299,1,,False
+6047,never,True,True,301,1,,False
+6048,never,True,True,286,1,,False
+6049,never,True,True,302,1,,False
+6050,never,True,True,282,1,,False
+6051,never,True,True,299,1,,False
+6052,never,True,True,304,1,,False
+6053,never,True,True,300,1,,False
+6054,never,True,True,303,1,,False
+6055,never,True,True,272,1,,False
+6056,never,True,True,292,1,,False
+6057,never,True,True,280,1,,False
+6058,never,True,True,267,1,,False
+6059,never,True,True,245,1,,False
+6060,never,True,True,325,1,,False
+6061,never,True,True,324,1,,False
+6062,never,True,True,278,1,,False
+6063,never,True,True,288,1,,False
+6064,never,True,True,313,1,,False
+6065,never,True,True,279,1,,False
+6066,never,True,True,287,1,,False
+6067,never,True,True,419,1,,False
+6068,never,True,True,242,1,,False
+6069,never,True,True,681,1,,False
+6070,never,True,True,280,1,,False
+6071,never,True,True,267,1,,False
+6072,never,True,True,291,1,,False
+6073,never,True,True,300,1,,False
+6074,never,True,True,258,1,,False
+6075,never,True,True,281,1,,False
+6076,never,True,True,258,1,,False
+6077,never,True,False,389,1,,False
+6078,never,True,True,328,1,,False
+6079,never,True,True,283,1,,False
+6080,never,True,True,310,1,,False
+6081,never,True,True,286,1,,False
+6082,never,True,True,279,1,,False
+6083,never,True,True,356,1,,False
+6084,never,False,False,-1,1,,False
+6085,never,False,False,-1,1,,False
+6086,never,True,True,291,1,,False
+6087,never,True,True,287,1,,False
+6088,never,True,True,278,1,,False
+6089,never,True,True,276,1,,False
+6090,never,True,True,263,1,,False
+6091,never,True,True,264,1,,False
+6092,never,True,True,325,1,,False
+6093,never,True,True,300,1,,False
+6094,never,True,True,270,1,,False
+6095,never,False,False,-1,1,,False
+6096,never,True,True,268,1,,False
+6097,never,True,True,294,1,,False
+6098,never,True,True,276,1,,False
+6099,never,True,True,262,1,,False
+6100,never,True,True,279,1,,False
+6101,never,True,True,272,1,,False
+6102,never,True,True,294,1,,False
+6103,never,True,True,291,1,,False
+6104,never,True,True,248,1,,False
+6105,never,True,True,284,1,,False
+6106,never,True,True,298,1,,False
+6107,never,True,True,288,1,,False
+6108,never,True,True,302,1,,False
+6109,never,True,True,780,1,,False
+6110,never,True,True,292,1,,False
+6111,never,True,True,262,1,,False
+6112,never,True,True,271,1,,False
+6113,never,True,True,281,1,,False
+6114,never,True,True,302,1,,False
+6115,never,True,True,314,1,,False
+6116,never,True,True,224,1,,False
+6117,never,True,True,482,1,,False
+6118,never,True,True,320,1,,False
+6119,never,False,False,-1,1,,False
+6120,never,True,True,312,1,,False
+6121,never,False,False,-1,1,,False
+6122,never,False,False,-1,1,,False
+6123,never,True,True,284,1,,False
+6124,never,False,False,-1,1,,False
+6125,never,True,True,269,1,,False
+6126,never,False,False,-1,1,,False
+6127,never,False,False,-1,1,,False
+6128,never,True,True,279,1,,False
+6129,never,True,True,276,1,,False
+6130,never,True,True,288,1,,False
+6131,never,True,True,295,1,,False
+6132,never,True,True,287,1,,False
+6133,never,True,True,343,1,,False
+6134,never,True,True,253,1,,False
+6135,never,True,True,278,1,,False
+6136,never,True,True,290,1,,False
+6137,never,True,True,280,1,,False
+6138,never,True,True,270,1,,False
+6139,never,False,False,-1,1,,False
+6140,never,True,True,321,1,,False
+6141,never,True,True,269,1,,False
+6142,never,True,True,326,1,,False
+6143,never,True,True,291,1,,False
+6144,never,True,True,313,1,,False
+6145,never,True,True,626,1,,False
+6146,never,True,True,266,1,,False
+6147,never,True,True,362,1,,False
+6148,never,False,False,-1,1,,False
+6149,never,False,False,-1,1,,False
+6150,never,True,True,318,1,,False
+6151,never,True,True,251,1,,False
+6152,never,True,True,307,1,,False
+6153,never,True,True,288,1,,False
+6154,never,True,True,292,1,,False
+6155,never,True,True,295,1,,False
+6156,never,False,False,-1,1,,False
+6157,never,True,True,227,1,,False
+6158,never,True,True,284,1,,False
+6159,never,True,True,906,1,,False
+6160,never,False,False,-1,1,,False
+6161,never,True,True,317,1,,False
+6162,never,False,False,-1,1,,False
+6163,never,True,True,308,1,,False
+6164,never,True,True,274,1,,False
+6165,never,True,True,279,1,,False
+6166,never,True,True,281,1,,False
+6167,never,True,True,313,1,,False
+6168,never,True,True,281,1,,False
+6169,never,True,True,296,1,,False
+6170,never,False,False,-1,1,,False
+6171,never,True,True,280,1,,False
+6172,never,True,True,292,1,,False
+6173,never,True,True,241,1,,False
+6174,never,True,True,318,1,,False
+6175,never,True,True,338,1,,False
+6176,never,True,True,292,1,,False
+6177,never,True,True,278,1,,False
+6178,never,True,False,1131,1,,False
+6179,never,True,True,278,1,,False
+6180,never,False,False,-1,1,,False
+6181,never,True,True,294,1,,False
+6182,never,True,True,293,1,,False
+6183,never,True,True,295,1,,False
+6184,never,True,True,245,1,,False
+6185,never,True,True,299,1,,False
+6186,never,True,True,286,1,,False
+6187,never,True,True,323,1,,False
+6188,never,True,True,281,1,,False
+6189,never,True,True,285,1,,False
+6190,never,True,True,296,1,,False
+6191,never,True,True,290,1,,False
+6192,never,True,True,294,1,,False
+6193,never,True,True,287,1,,False
+6194,never,True,True,886,1,,False
+6195,never,True,True,277,1,,False
+6196,never,True,True,271,1,,False
+6197,never,True,True,296,1,,False
+6198,never,False,False,-1,1,,False
+6199,never,False,False,-1,1,,False
+6200,never,True,True,318,1,,False
+6201,never,True,True,287,1,,False
+6202,never,True,True,304,1,,False
+6203,never,True,True,274,1,,False
+6204,never,True,True,278,1,,False
+6205,never,True,True,323,1,,False
+6206,never,True,True,282,1,,False
+6207,never,True,True,303,1,,False
+6208,never,True,True,294,1,,False
+6209,never,False,False,-1,1,,False
+6210,never,True,True,294,1,,False
+6211,never,True,True,368,1,,False
+6212,never,True,True,247,1,,False
+6213,never,True,True,283,1,,False
+6214,never,True,True,287,1,,False
+6215,never,True,False,239,1,,False
+6216,never,True,True,291,1,,False
+6217,never,True,True,271,1,,False
+6218,never,True,True,273,1,,False
+6219,never,True,True,289,1,,False
+6220,never,True,True,322,1,,False
+6221,never,True,True,297,1,,False
+6222,never,True,True,299,1,,False
+6223,never,True,True,280,1,,False
+6224,never,True,True,360,1,,False
+6225,never,True,True,298,1,,False
+6226,never,True,True,304,1,,False
+6227,never,True,True,411,1,,False
+6228,never,True,True,386,1,,False
+6229,never,True,True,237,1,,False
+6230,never,True,True,269,1,,False
+6231,never,True,True,297,1,,False
+6232,never,True,True,325,1,,False
+6233,never,True,True,267,1,,False
+6234,never,True,True,299,1,,False
+6235,never,True,True,329,1,,False
+6236,never,True,True,292,1,,False
+6237,never,True,True,294,1,,False
+6238,never,True,True,309,1,,False
+6239,never,True,True,253,1,,False
+6240,never,True,True,291,1,,False
+6241,never,True,True,279,1,,False
+6242,never,True,True,312,1,,False
+6243,never,True,True,272,1,,False
+6244,never,True,True,281,1,,False
+6245,never,False,False,-1,1,,False
+6246,never,True,True,325,1,,False
+6247,never,True,True,330,1,,False
+6248,never,True,True,269,1,,False
+6249,never,True,True,373,1,,False
+6250,never,True,True,271,1,,False
+6251,never,True,True,337,1,,False
+6252,never,True,True,260,1,,False
+6253,never,True,True,310,1,,False
+6254,never,True,True,265,1,,False
+6255,never,False,False,-1,1,,False
+6256,never,False,False,-1,1,,False
+6257,never,True,True,261,1,,False
+6258,never,True,True,289,1,,False
+6259,never,True,True,276,1,,False
+6260,never,True,True,275,1,,False
+6261,never,True,True,280,1,,False
+6262,never,True,True,323,1,,False
+6263,never,True,True,302,1,,False
+6264,never,True,True,304,1,,False
+6265,never,False,False,-1,1,,False
+6266,never,True,True,261,1,,False
+6267,never,True,True,291,1,,False
+6268,never,False,False,-1,1,,False
+6269,never,True,True,268,1,,False
+6270,never,True,True,502,1,,False
+6271,never,True,True,284,1,,False
+6272,never,False,False,-1,1,,False
+6273,never,True,True,296,1,,False
+6274,never,True,True,467,1,,False
+6275,never,True,True,296,1,,False
+6276,never,True,True,280,1,,False
+6277,never,True,True,299,1,,False
+6278,never,True,True,292,1,,False
+6279,never,False,False,-1,1,,False
+6280,never,True,True,295,1,,False
+6281,never,True,True,258,1,,False
+6282,never,True,True,1102,1,,False
+6283,never,False,False,-1,1,,False
+6284,never,True,True,263,1,,False
+6285,never,True,True,302,1,,False
+6286,never,True,True,688,1,,False
+6287,never,False,False,-1,1,,False
+6288,never,True,True,296,1,,False
+6289,never,True,True,262,1,,False
+6290,never,True,True,238,1,,False
+6291,never,True,True,503,1,,False
+6292,never,True,True,238,1,,False
+6293,never,True,True,296,1,,False
+6294,never,True,True,261,1,,False
+6295,never,True,True,294,1,,False
+6296,never,True,True,280,1,,False
+6297,never,True,True,293,1,,False
+6298,never,True,True,274,1,,False
+6299,never,True,True,266,1,,False
+6300,never,True,True,267,1,,False
+6301,never,True,False,409,1,,False
+6302,never,True,True,295,1,,False
+6303,never,True,True,289,1,,False
+6304,never,True,True,282,1,,False
+6305,never,True,True,255,1,,False
+6306,never,True,True,274,1,,False
+6307,never,True,True,276,1,,False
+6308,never,True,True,847,1,,False
+6309,never,True,True,257,1,,False
+6310,never,True,True,432,1,,False
+6311,never,True,True,315,1,,False
+6312,never,True,True,287,1,,False
+6313,never,True,True,262,1,,False
+6314,never,True,True,282,1,,False
+6315,never,True,True,288,1,,False
+6316,never,True,True,245,1,,False
+6317,never,True,True,492,1,,False
+6318,never,False,False,-1,1,,False
+6319,never,True,True,285,1,,False
+6320,never,True,True,276,1,,False
+6321,never,True,True,703,1,,False
+6322,never,True,True,281,1,,False
+6323,never,True,True,277,1,,False
+6324,never,True,True,260,1,,False
+6325,never,True,True,279,1,,False
+6326,never,True,True,290,1,,False
+6327,never,True,True,314,1,,False
+6328,never,True,True,282,1,,False
+6329,never,True,True,272,1,,False
+6330,never,True,True,296,1,,False
+6331,never,False,False,-1,1,,False
+6332,never,True,True,267,1,,False
+6333,never,True,True,300,1,,False
+6334,never,True,True,315,1,,False
+6335,never,True,True,296,1,,False
+6336,never,True,True,282,1,,False
+6337,never,False,False,-1,1,,False
+6338,never,True,True,264,1,,False
+6339,never,True,True,264,1,,False
+6340,never,True,True,284,1,,False
+6341,never,True,True,240,1,,False
+6342,never,True,False,1140,1,,False
+6343,never,True,True,270,1,,False
+6344,never,True,True,288,1,,False
+6345,never,True,True,294,1,,False
+6346,never,True,True,279,1,,False
+6347,never,True,False,324,1,,False
+6348,never,True,True,323,1,,False
+6349,never,True,True,321,1,,False
+6350,never,True,True,267,1,,False
+6351,never,True,True,252,1,,False
+6352,never,True,True,318,1,,False
+6353,never,False,False,-1,1,,False
+6354,never,True,True,295,1,,False
+6355,never,True,True,631,1,,False
+6356,never,True,True,269,1,,False
+6357,never,True,True,305,1,,False
+6358,never,True,True,317,1,,False
+6359,never,False,False,-1,1,,False
+6360,never,True,True,304,1,,False
+6361,never,True,True,253,1,,False
+6362,never,True,True,292,1,,False
+6363,never,False,False,-1,1,,False
+6364,never,True,True,292,1,,False
+6365,never,True,True,292,1,,False
+6366,never,True,True,266,1,,False
+6367,never,True,True,263,1,,False
+6368,never,True,False,419,1,,False
+6369,never,True,True,284,1,,False
+6370,never,True,True,298,1,,False
+6371,never,True,True,297,1,,False
+6372,never,True,True,241,1,,False
+6373,never,True,True,289,1,,False
+6374,never,True,True,269,1,,False
+6375,never,True,True,261,1,,False
+6376,never,True,True,285,1,,False
+6377,never,False,False,-1,1,,False
+6378,never,True,True,285,1,,False
+6379,never,True,True,301,1,,False
+6380,never,True,True,302,1,,False
+6381,never,True,True,302,1,,False
+6382,never,True,True,308,1,,False
+6383,never,True,True,293,1,,False
+6384,never,True,True,270,1,,False
+6385,never,True,True,273,1,,False
+6386,never,True,True,316,1,,False
+6387,never,True,True,266,1,,False
+6388,never,False,False,-1,1,,False
+6389,never,False,False,-1,1,,False
+6390,never,True,True,286,1,,False
+6391,never,True,True,295,1,,False
+6392,never,True,True,288,1,,False
+6393,never,True,True,330,1,,False
+6394,never,False,False,-1,1,,False
+6395,never,True,True,277,1,,False
+6396,never,True,True,294,1,,False
+6397,never,True,True,299,1,,False
+6398,never,True,True,302,1,,False
+6399,never,True,True,233,1,,False
+6400,never,True,True,289,1,,False
+6401,never,True,True,261,1,,False
+6402,never,True,True,291,1,,False
+6403,never,True,True,296,1,,False
+6404,never,True,True,279,1,,False
+6405,never,True,True,278,1,,False
+6406,never,True,True,266,1,,False
+6407,never,True,True,276,1,,False
+6408,never,True,False,268,1,,False
+6409,never,True,False,1010,1,,False
+6410,never,True,True,268,1,,False
+6411,never,True,True,278,1,,False
+6412,never,True,True,289,1,,False
+6413,never,True,True,296,1,,False
+6414,never,True,True,830,1,,False
+6415,never,False,False,-1,1,,False
+6416,never,True,True,287,1,,False
+6417,never,True,True,295,1,,False
+6418,never,True,True,294,1,,False
+6419,never,True,True,286,1,,False
+6420,never,True,True,287,1,,False
+6421,never,True,True,294,1,,False
+6422,never,True,True,801,1,,False
+6423,never,True,True,276,1,,False
+6424,never,False,False,-1,1,,False
+6425,never,True,True,258,1,,False
+6426,never,True,True,288,1,,False
+6427,never,True,True,288,1,,False
+6428,never,True,True,258,1,,False
+6429,never,True,True,283,1,,False
+6430,never,True,True,297,1,,False
+6431,never,True,True,274,1,,False
+6432,never,True,False,230,1,,False
+6433,never,True,True,239,1,,False
+6434,never,False,False,-1,1,,False
+6435,never,True,True,288,1,,False
+6436,never,False,False,-1,1,,False
+6437,never,True,True,271,1,,False
+6438,never,True,True,323,1,,False
+6439,never,True,True,304,1,,False
+6440,never,True,True,295,1,,False
+6441,never,True,True,280,1,,False
+6442,never,False,False,-1,1,,False
+6443,never,True,True,300,1,,False
+6444,never,True,True,284,1,,False
+6445,never,True,True,297,1,,False
+6446,never,False,False,-1,1,,False
+6447,never,True,True,636,1,,False
+6448,never,True,True,306,1,,False
+6449,never,True,True,428,1,,False
+6450,never,True,True,248,1,,False
+6451,never,True,True,364,1,,False
+6452,never,True,False,720,1,,False
+6453,never,False,False,-1,1,,False
+6454,never,True,True,287,1,,False
+6455,never,True,True,258,1,,False
+6456,never,True,True,284,1,,False
+6457,never,True,True,297,1,,False
+6458,never,True,True,300,1,,False
+6459,never,True,True,342,1,,False
+6460,never,True,True,778,1,,False
+6461,never,True,True,282,1,,False
+6462,never,False,False,-1,1,,False
+6463,never,True,True,340,1,,False
+6464,never,True,True,259,1,,False
+6465,never,True,True,400,1,,False
+6466,never,True,True,283,1,,False
+6467,never,True,True,247,1,,False
+6468,never,False,False,-1,1,,False
+6469,never,True,True,266,1,,False
+6470,never,True,True,269,1,,False
+6471,never,True,False,297,1,,False
+6472,never,True,True,278,1,,False
+6473,never,True,True,311,1,,False
+6474,never,True,True,291,1,,False
+6475,never,True,True,299,1,,False
+6476,never,True,True,285,1,,False
+6477,never,True,True,296,1,,False
+6478,never,True,True,292,1,,False
+6479,never,True,True,295,1,,False
+6480,never,True,True,278,1,,False
+6481,never,True,True,291,1,,False
+6482,never,True,True,285,1,,False
+6483,never,True,True,296,1,,False
+6484,never,True,True,262,1,,False
+6485,never,True,True,306,1,,False
+6486,never,True,True,290,1,,False
+6487,never,True,True,307,1,,False
+6488,never,True,True,250,1,,False
+6489,never,True,True,283,1,,False
+6490,never,True,True,255,1,,False
+6491,never,True,True,312,1,,False
+6492,never,False,False,-1,1,,False
+6493,never,True,True,1092,1,,False
+6494,never,True,True,618,1,,False
+6495,never,True,True,322,1,,False
+6496,never,True,True,351,1,,False
+6497,never,True,True,267,1,,False
+6498,never,False,False,-1,1,,False
+6499,never,True,True,248,1,,False
+6000,timer and referee,False,False,-1,3,time time,False
+6001,timer and referee,True,True,317,1,,True
+6002,timer and referee,True,True,356,1,,True
+6003,timer and referee,True,True,283,1,,True
+6004,timer and referee,True,False,1179,3,time time,False
+6005,timer and referee,True,True,277,1,,True
+6006,timer and referee,True,True,282,1,,True
+6007,timer and referee,True,True,288,1,,True
+6008,timer and referee,True,True,283,1,,True
+6009,timer and referee,True,True,305,1,,True
+6010,timer and referee,False,False,-1,3,time time,False
+6011,timer and referee,True,True,257,1,,True
+6012,timer and referee,True,True,313,1,,True
+6013,timer and referee,True,True,275,1,,True
+6014,timer and referee,True,True,326,1,,True
+6015,timer and referee,True,True,294,1,,True
+6016,timer and referee,True,True,242,1,,True
+6017,timer and referee,True,True,281,1,,True
+6018,timer and referee,True,True,317,1,,True
+6019,timer and referee,True,True,335,1,,True
+6020,timer and referee,True,True,283,1,,True
+6021,timer and referee,True,True,286,1,,True
+6022,timer and referee,True,True,293,1,,True
+6023,timer and referee,True,True,269,1,,True
+6024,timer and referee,True,True,337,1,,True
+6025,timer and referee,False,False,-1,3,time time,False
+6026,timer and referee,True,True,272,1,,True
+6027,timer and referee,True,True,277,1,,True
+6028,timer and referee,True,True,292,1,,True
+6029,timer and referee,True,True,266,1,,True
+6030,timer and referee,True,True,739,2,time,True
+6031,timer and referee,True,True,330,1,,True
+6032,timer and referee,True,True,322,1,,True
+6033,timer and referee,True,True,275,1,,True
+6034,timer and referee,True,True,243,1,,True
+6035,timer and referee,True,True,280,1,,True
+6036,timer and referee,True,True,316,1,,True
+6037,timer and referee,True,True,301,1,,True
+6038,timer and referee,True,True,297,1,,True
+6039,timer and referee,True,True,248,1,,True
+6040,timer and referee,True,True,272,1,,True
+6041,timer and referee,True,True,260,1,,True
+6042,timer and referee,True,True,267,1,,True
+6043,timer and referee,True,True,291,1,,True
+6044,timer and referee,True,True,288,1,,True
+6045,timer and referee,False,False,-1,3,time time,False
+6046,timer and referee,True,True,299,1,,True
+6047,timer and referee,True,True,301,1,,True
+6048,timer and referee,True,True,286,1,,True
+6049,timer and referee,True,True,302,1,,True
+6050,timer and referee,True,True,282,1,,True
+6051,timer and referee,True,True,299,1,,True
+6052,timer and referee,True,True,304,1,,True
+6053,timer and referee,True,True,300,1,,True
+6054,timer and referee,True,True,303,1,,True
+6055,timer and referee,True,True,272,1,,True
+6056,timer and referee,True,True,292,1,,True
+6057,timer and referee,True,True,280,1,,True
+6058,timer and referee,True,True,267,1,,True
+6059,timer and referee,True,True,245,1,,True
+6060,timer and referee,True,True,325,1,,True
+6061,timer and referee,True,True,324,1,,True
+6062,timer and referee,True,True,278,1,,True
+6063,timer and referee,True,True,288,1,,True
+6064,timer and referee,True,True,313,1,,True
+6065,timer and referee,True,True,279,1,,True
+6066,timer and referee,True,True,287,1,,True
+6067,timer and referee,False,False,-1,3,time time,False
+6068,timer and referee,True,True,242,1,,True
+6069,timer and referee,True,True,779,2,time,True
+6070,timer and referee,True,True,280,1,,True
+6071,timer and referee,True,True,267,1,,True
+6072,timer and referee,True,True,291,1,,True
+6073,timer and referee,True,True,300,1,,True
+6074,timer and referee,True,True,258,1,,True
+6075,timer and referee,True,True,281,1,,True
+6076,timer and referee,True,True,258,1,,True
+6077,timer and referee,True,False,389,3,time time,False
+6078,timer and referee,True,True,328,1,,True
+6079,timer and referee,True,True,283,1,,True
+6080,timer and referee,True,True,310,1,,True
+6081,timer and referee,True,True,286,1,,True
+6082,timer and referee,True,True,279,1,,True
+6083,timer and referee,True,False,356,3,time time,False
+6084,timer and referee,True,True,713,2,time,True
+6085,timer and referee,False,False,-1,3,time time,False
+6086,timer and referee,True,True,291,1,,True
+6087,timer and referee,True,True,287,1,,True
+6088,timer and referee,True,True,278,1,,True
+6089,timer and referee,True,True,276,1,,True
+6090,timer and referee,True,True,263,1,,True
+6091,timer and referee,True,True,264,1,,True
+6092,timer and referee,True,True,325,1,,True
+6093,timer and referee,True,True,300,1,,True
+6094,timer and referee,True,True,270,1,,True
+6095,timer and referee,False,False,-1,3,time time,False
+6096,timer and referee,True,True,268,1,,True
+6097,timer and referee,True,True,294,1,,True
+6098,timer and referee,True,True,276,1,,True
+6099,timer and referee,True,True,262,1,,True
+6100,timer and referee,True,True,279,1,,True
+6101,timer and referee,True,True,272,1,,True
+6102,timer and referee,True,True,294,1,,True
+6103,timer and referee,True,True,291,1,,True
+6104,timer and referee,True,True,248,1,,True
+6105,timer and referee,True,True,284,1,,True
+6106,timer and referee,True,True,298,1,,True
+6107,timer and referee,True,True,288,1,,True
+6108,timer and referee,True,True,302,1,,True
+6109,timer and referee,True,False,1199,3,time time,False
+6110,timer and referee,True,True,292,1,,True
+6111,timer and referee,True,True,262,1,,True
+6112,timer and referee,True,True,271,1,,True
+6113,timer and referee,True,True,281,1,,True
+6114,timer and referee,True,True,302,1,,True
+6115,timer and referee,True,True,314,1,,True
+6116,timer and referee,True,True,224,1,,True
+6117,timer and referee,False,False,-1,3,time time,False
+6118,timer and referee,True,True,320,1,,True
+6119,timer and referee,False,False,-1,3,time time,False
+6120,timer and referee,True,True,312,1,,True
+6121,timer and referee,False,False,-1,3,time time,False
+6122,timer and referee,False,False,-1,3,time time,False
+6123,timer and referee,True,True,284,1,,True
+6124,timer and referee,False,False,-1,3,time time,False
+6125,timer and referee,True,True,269,1,,True
+6126,timer and referee,True,False,1144,3,time time,False
+6127,timer and referee,True,True,732,2,time,True
+6128,timer and referee,True,True,279,1,,True
+6129,timer and referee,True,True,276,1,,True
+6130,timer and referee,True,True,288,1,,True
+6131,timer and referee,True,True,295,1,,True
+6132,timer and referee,True,True,287,1,,True
+6133,timer and referee,True,True,343,1,,True
+6134,timer and referee,True,True,253,1,,True
+6135,timer and referee,True,True,278,1,,True
+6136,timer and referee,True,True,290,1,,True
+6137,timer and referee,True,True,280,1,,True
+6138,timer and referee,True,True,270,1,,True
+6139,timer and referee,True,True,726,2,time,True
+6140,timer and referee,True,True,321,1,,True
+6141,timer and referee,True,True,269,1,,True
+6142,timer and referee,True,True,326,1,,True
+6143,timer and referee,True,True,291,1,,True
+6144,timer and referee,True,True,313,1,,True
+6145,timer and referee,True,True,758,2,time,True
+6146,timer and referee,True,True,266,1,,True
+6147,timer and referee,True,True,362,2,time,True
+6148,timer and referee,True,True,714,2,time,True
+6149,timer and referee,True,True,732,2,time,True
+6150,timer and referee,True,True,318,1,,True
+6151,timer and referee,True,True,251,1,,True
+6152,timer and referee,True,True,307,1,,True
+6153,timer and referee,True,True,288,1,,True
+6154,timer and referee,True,True,292,1,,True
+6155,timer and referee,True,True,295,1,,True
+6156,timer and referee,True,True,732,2,time,True
+6157,timer and referee,True,True,227,1,,True
+6158,timer and referee,True,True,284,1,,True
+6159,timer and referee,True,False,798,3,time time,False
+6160,timer and referee,True,False,687,3,time time,False
+6161,timer and referee,True,True,317,1,,True
+6162,timer and referee,False,False,-1,3,time time,False
+6163,timer and referee,True,True,308,1,,True
+6164,timer and referee,True,True,274,1,,True
+6165,timer and referee,True,True,279,1,,True
+6166,timer and referee,True,True,281,1,,True
+6167,timer and referee,True,True,313,1,,True
+6168,timer and referee,True,True,281,1,,True
+6169,timer and referee,True,True,296,1,,True
+6170,timer and referee,False,False,-1,3,time time,False
+6171,timer and referee,True,True,280,1,,True
+6172,timer and referee,True,True,292,1,,True
+6173,timer and referee,True,True,241,1,,True
+6174,timer and referee,True,True,318,1,,True
+6175,timer and referee,True,True,338,1,,True
+6176,timer and referee,True,True,292,1,,True
+6177,timer and referee,True,True,278,1,,True
+6178,timer and referee,True,True,702,2,time,True
+6179,timer and referee,True,True,278,1,,True
+6180,timer and referee,False,False,-1,3,time time,False
+6181,timer and referee,True,True,294,1,,True
+6182,timer and referee,True,True,293,1,,True
+6183,timer and referee,True,True,295,1,,True
+6184,timer and referee,True,True,245,1,,True
+6185,timer and referee,True,True,299,1,,True
+6186,timer and referee,True,True,286,1,,True
+6187,timer and referee,True,True,323,1,,True
+6188,timer and referee,True,True,281,1,,True
+6189,timer and referee,True,True,285,1,,True
+6190,timer and referee,True,True,296,1,,True
+6191,timer and referee,True,True,290,1,,True
+6192,timer and referee,True,True,294,1,,True
+6193,timer and referee,True,True,287,1,,True
+6194,timer and referee,True,True,721,2,time,True
+6195,timer and referee,True,True,277,1,,True
+6196,timer and referee,True,True,271,1,,True
+6197,timer and referee,True,True,296,1,,True
+6198,timer and referee,False,False,-1,3,time time,False
+6199,timer and referee,True,True,738,2,time,True
+6200,timer and referee,True,True,318,1,,True
+6201,timer and referee,True,True,287,1,,True
+6202,timer and referee,True,True,304,1,,True
+6203,timer and referee,True,True,274,1,,True
+6204,timer and referee,True,True,278,1,,True
+6205,timer and referee,True,True,323,1,,True
+6206,timer and referee,True,True,282,1,,True
+6207,timer and referee,True,True,303,1,,True
+6208,timer and referee,True,True,294,1,,True
+6209,timer and referee,True,True,725,2,time,True
+6210,timer and referee,True,True,294,1,,True
+6211,timer and referee,True,False,368,3,time time,False
+6212,timer and referee,True,True,247,1,,True
+6213,timer and referee,True,True,283,1,,True
+6214,timer and referee,True,True,287,1,,True
+6215,timer and referee,True,False,239,3,time time,False
+6216,timer and referee,True,True,291,1,,True
+6217,timer and referee,True,True,271,1,,True
+6218,timer and referee,True,True,273,1,,True
+6219,timer and referee,True,True,289,1,,True
+6220,timer and referee,True,True,322,1,,True
+6221,timer and referee,True,True,297,1,,True
+6222,timer and referee,True,True,299,1,,True
+6223,timer and referee,True,True,280,1,,True
+6224,timer and referee,True,True,360,1,,True
+6225,timer and referee,True,True,298,1,,True
+6226,timer and referee,True,True,304,1,,True
+6227,timer and referee,True,False,756,3,time time,False
+6228,timer and referee,True,False,386,3,time time,False
+6229,timer and referee,True,True,237,1,,True
+6230,timer and referee,True,True,269,1,,True
+6231,timer and referee,True,True,297,1,,True
+6232,timer and referee,True,True,325,1,,True
+6233,timer and referee,True,True,267,1,,True
+6234,timer and referee,True,True,299,1,,True
+6235,timer and referee,True,True,329,1,,True
+6236,timer and referee,True,True,292,1,,True
+6237,timer and referee,True,True,294,1,,True
+6238,timer and referee,True,True,309,1,,True
+6239,timer and referee,True,True,253,1,,True
+6240,timer and referee,True,True,291,1,,True
+6241,timer and referee,True,True,279,1,,True
+6242,timer and referee,True,True,312,1,,True
+6243,timer and referee,True,True,272,1,,True
+6244,timer and referee,True,True,281,1,,True
+6245,timer and referee,False,False,-1,3,time time,False
+6246,timer and referee,True,True,325,1,,True
+6247,timer and referee,True,True,330,1,,True
+6248,timer and referee,True,True,269,1,,True
+6249,timer and referee,True,False,373,3,time time,False
+6250,timer and referee,True,True,271,1,,True
+6251,timer and referee,True,True,337,1,,True
+6252,timer and referee,True,True,260,1,,True
+6253,timer and referee,True,True,310,1,,True
+6254,timer and referee,True,True,265,1,,True
+6255,timer and referee,False,False,-1,3,time time,False
+6256,timer and referee,False,False,-1,3,time time,False
+6257,timer and referee,True,True,261,1,,True
+6258,timer and referee,True,True,289,1,,True
+6259,timer and referee,True,True,276,1,,True
+6260,timer and referee,True,True,275,1,,True
+6261,timer and referee,True,True,280,1,,True
+6262,timer and referee,True,True,323,1,,True
+6263,timer and referee,True,True,302,1,,True
+6264,timer and referee,True,True,304,1,,True
+6265,timer and referee,False,False,-1,3,time time,False
+6266,timer and referee,True,True,261,1,,True
+6267,timer and referee,True,True,291,1,,True
+6268,timer and referee,True,True,749,2,time,True
+6269,timer and referee,True,True,268,1,,True
+6270,timer and referee,True,True,758,2,time,True
+6271,timer and referee,True,True,284,1,,True
+6272,timer and referee,True,True,757,2,time,True
+6273,timer and referee,True,True,296,1,,True
+6274,timer and referee,True,False,1198,3,time time,False
+6275,timer and referee,True,True,296,1,,True
+6276,timer and referee,True,True,280,1,,True
+6277,timer and referee,True,True,299,1,,True
+6278,timer and referee,True,True,292,1,,True
+6279,timer and referee,False,False,-1,3,time time,False
+6280,timer and referee,True,True,295,1,,True
+6281,timer and referee,True,True,258,1,,True
+6282,timer and referee,False,False,-1,3,time time,False
+6283,timer and referee,True,True,758,2,time,True
+6284,timer and referee,True,True,263,1,,True
+6285,timer and referee,True,True,302,1,,True
+6286,timer and referee,True,True,735,2,time,True
+6287,timer and referee,False,False,-1,3,time time,False
+6288,timer and referee,True,True,296,1,,True
+6289,timer and referee,True,True,262,1,,True
+6290,timer and referee,True,True,238,1,,True
+6291,timer and referee,False,False,-1,3,time time,False
+6292,timer and referee,True,True,238,1,,True
+6293,timer and referee,True,True,296,1,,True
+6294,timer and referee,True,True,261,1,,True
+6295,timer and referee,True,True,294,1,,True
+6296,timer and referee,True,True,280,1,,True
+6297,timer and referee,True,True,293,1,,True
+6298,timer and referee,True,True,274,1,,True
+6299,timer and referee,True,True,266,1,,True
+6300,timer and referee,True,True,267,1,,True
+6301,timer and referee,True,False,759,3,time time,False
+6302,timer and referee,True,True,295,1,,True
+6303,timer and referee,True,True,289,1,,True
+6304,timer and referee,True,True,282,1,,True
+6305,timer and referee,True,True,255,1,,True
+6306,timer and referee,True,True,274,1,,True
+6307,timer and referee,True,True,276,1,,True
+6308,timer and referee,True,True,736,2,time,True
+6309,timer and referee,True,True,257,1,,True
+6310,timer and referee,True,False,760,3,time time,False
+6311,timer and referee,True,True,315,1,,True
+6312,timer and referee,True,True,287,1,,True
+6313,timer and referee,True,True,262,1,,True
+6314,timer and referee,True,True,282,1,,True
+6315,timer and referee,True,True,288,1,,True
+6316,timer and referee,True,True,245,1,,True
+6317,timer and referee,True,False,1193,3,time time,False
+6318,timer and referee,True,True,722,2,time,True
+6319,timer and referee,True,True,285,1,,True
+6320,timer and referee,True,True,276,1,,True
+6321,timer and referee,False,False,-1,3,time time,False
+6322,timer and referee,True,True,281,1,,True
+6323,timer and referee,True,True,277,1,,True
+6324,timer and referee,True,True,260,1,,True
+6325,timer and referee,True,True,279,1,,True
+6326,timer and referee,True,True,290,1,,True
+6327,timer and referee,True,True,314,1,,True
+6328,timer and referee,True,True,282,1,,True
+6329,timer and referee,True,True,272,1,,True
+6330,timer and referee,True,True,296,1,,True
+6331,timer and referee,True,True,747,2,time,True
+6332,timer and referee,True,True,267,1,,True
+6333,timer and referee,True,True,300,1,,True
+6334,timer and referee,True,True,315,1,,True
+6335,timer and referee,True,True,296,1,,True
+6336,timer and referee,True,True,282,1,,True
+6337,timer and referee,True,True,688,2,time,True
+6338,timer and referee,True,True,264,1,,True
+6339,timer and referee,True,True,264,1,,True
+6340,timer and referee,True,True,284,1,,True
+6341,timer and referee,True,True,240,1,,True
+6342,timer and referee,False,False,-1,3,time time,False
+6343,timer and referee,True,True,270,1,,True
+6344,timer and referee,True,True,288,1,,True
+6345,timer and referee,True,True,294,1,,True
+6346,timer and referee,True,True,279,1,,True
+6347,timer and referee,True,True,324,1,,True
+6348,timer and referee,True,True,323,1,,True
+6349,timer and referee,True,True,321,1,,True
+6350,timer and referee,True,True,267,1,,True
+6351,timer and referee,True,True,252,1,,True
+6352,timer and referee,True,True,318,1,,True
+6353,timer and referee,True,True,750,2,time,True
+6354,timer and referee,True,True,295,1,,True
+6355,timer and referee,True,True,782,2,time,True
+6356,timer and referee,True,True,269,1,,True
+6357,timer and referee,True,True,305,1,,True
+6358,timer and referee,True,True,317,1,,True
+6359,timer and referee,False,False,-1,3,time time,False
+6360,timer and referee,True,True,304,1,,True
+6361,timer and referee,True,True,253,1,,True
+6362,timer and referee,True,True,292,1,,True
+6363,timer and referee,False,False,-1,3,time time,False
+6364,timer and referee,True,True,292,1,,True
+6365,timer and referee,True,True,292,1,,True
+6366,timer and referee,True,True,266,1,,True
+6367,timer and referee,True,True,263,1,,True
+6368,timer and referee,True,True,749,2,time,True
+6369,timer and referee,True,True,284,1,,True
+6370,timer and referee,True,True,298,1,,True
+6371,timer and referee,True,True,297,1,,True
+6372,timer and referee,True,True,241,1,,True
+6373,timer and referee,True,True,289,1,,True
+6374,timer and referee,True,True,269,1,,True
+6375,timer and referee,True,True,261,1,,True
+6376,timer and referee,True,True,285,1,,True
+6377,timer and referee,False,False,-1,3,time time,False
+6378,timer and referee,True,True,285,1,,True
+6379,timer and referee,True,True,301,1,,True
+6380,timer and referee,True,True,302,1,,True
+6381,timer and referee,True,True,302,1,,True
+6382,timer and referee,True,True,308,1,,True
+6383,timer and referee,True,True,293,1,,True
+6384,timer and referee,True,True,270,1,,True
+6385,timer and referee,True,True,273,1,,True
+6386,timer and referee,True,True,316,1,,True
+6387,timer and referee,True,True,266,1,,True
+6388,timer and referee,True,True,743,2,time,True
+6389,timer and referee,False,False,-1,3,time time,False
+6390,timer and referee,True,True,286,1,,True
+6391,timer and referee,True,True,295,1,,True
+6392,timer and referee,True,True,288,1,,True
+6393,timer and referee,True,True,330,1,,True
+6394,timer and referee,True,True,733,2,time,True
+6395,timer and referee,True,True,277,1,,True
+6396,timer and referee,True,True,294,1,,True
+6397,timer and referee,True,True,299,1,,True
+6398,timer and referee,True,True,302,1,,True
+6399,timer and referee,True,True,233,1,,True
+6400,timer and referee,True,True,289,1,,True
+6401,timer and referee,True,True,261,1,,True
+6402,timer and referee,True,True,291,1,,True
+6403,timer and referee,True,True,296,1,,True
+6404,timer and referee,True,True,279,1,,True
+6405,timer and referee,True,True,278,1,,True
+6406,timer and referee,True,True,266,1,,True
+6407,timer and referee,True,True,276,1,,True
+6408,timer and referee,True,True,268,1,,True
+6409,timer and referee,True,True,680,2,time,True
+6410,timer and referee,True,True,268,1,,True
+6411,timer and referee,True,True,278,1,,True
+6412,timer and referee,True,True,289,1,,True
+6413,timer and referee,True,True,296,1,,True
+6414,timer and referee,True,True,718,2,time,True
+6415,timer and referee,True,True,717,2,time,True
+6416,timer and referee,True,True,287,1,,True
+6417,timer and referee,True,True,295,1,,True
+6418,timer and referee,True,True,294,1,,True
+6419,timer and referee,True,True,286,1,,True
+6420,timer and referee,True,True,287,1,,True
+6421,timer and referee,True,True,294,1,,True
+6422,timer and referee,True,True,748,2,time,True
+6423,timer and referee,True,True,276,1,,True
+6424,timer and referee,True,True,715,2,time,True
+6425,timer and referee,True,True,258,1,,True
+6426,timer and referee,True,True,288,1,,True
+6427,timer and referee,True,True,288,1,,True
+6428,timer and referee,True,True,258,1,,True
+6429,timer and referee,True,True,283,1,,True
+6430,timer and referee,True,True,297,1,,True
+6431,timer and referee,True,True,274,1,,True
+6432,timer and referee,True,True,230,1,,True
+6433,timer and referee,True,True,239,1,,True
+6434,timer and referee,True,True,754,2,time,True
+6435,timer and referee,True,True,288,1,,True
+6436,timer and referee,True,False,1182,3,time time,False
+6437,timer and referee,True,True,271,1,,True
+6438,timer and referee,True,True,323,1,,True
+6439,timer and referee,True,True,304,1,,True
+6440,timer and referee,True,True,295,1,,True
+6441,timer and referee,True,True,280,1,,True
+6442,timer and referee,False,False,-1,3,time time,False
+6443,timer and referee,True,True,300,1,,True
+6444,timer and referee,True,True,284,1,,True
+6445,timer and referee,True,True,297,1,,True
+6446,timer and referee,True,True,732,2,time,True
+6447,timer and referee,False,False,-1,3,time time,False
+6448,timer and referee,True,True,306,1,,True
+6449,timer and referee,True,True,588,2,time,True
+6450,timer and referee,True,True,248,1,,True
+6451,timer and referee,True,True,364,1,,True
+6452,timer and referee,False,False,-1,3,time time,False
+6453,timer and referee,False,False,-1,3,time time,False
+6454,timer and referee,True,True,287,1,,True
+6455,timer and referee,True,True,258,1,,True
+6456,timer and referee,True,True,284,1,,True
+6457,timer and referee,True,True,297,1,,True
+6458,timer and referee,True,True,300,1,,True
+6459,timer and referee,True,True,342,1,,True
+6460,timer and referee,False,False,-1,3,time time,False
+6461,timer and referee,True,True,282,1,,True
+6462,timer and referee,False,False,-1,3,time time,False
+6463,timer and referee,True,True,340,1,,True
+6464,timer and referee,True,True,259,1,,True
+6465,timer and referee,False,False,-1,3,time time,False
+6466,timer and referee,True,True,283,1,,True
+6467,timer and referee,True,True,247,1,,True
+6468,timer and referee,False,False,-1,3,time time,False
+6469,timer and referee,True,True,266,1,,True
+6470,timer and referee,True,True,269,1,,True
+6471,timer and referee,True,False,297,3,time time,False
+6472,timer and referee,True,True,278,1,,True
+6473,timer and referee,True,True,311,1,,True
+6474,timer and referee,True,True,291,1,,True
+6475,timer and referee,True,True,299,1,,True
+6476,timer and referee,True,True,285,1,,True
+6477,timer and referee,True,True,296,1,,True
+6478,timer and referee,True,True,292,1,,True
+6479,timer and referee,True,True,295,1,,True
+6480,timer and referee,True,True,278,1,,True
+6481,timer and referee,True,True,291,1,,True
+6482,timer and referee,True,True,285,1,,True
+6483,timer and referee,True,True,296,1,,True
+6484,timer and referee,True,True,262,1,,True
+6485,timer and referee,True,True,306,1,,True
+6486,timer and referee,True,True,290,1,,True
+6487,timer and referee,True,True,307,1,,True
+6488,timer and referee,True,True,250,1,,True
+6489,timer and referee,True,True,283,1,,True
+6490,timer and referee,True,True,255,1,,True
+6491,timer and referee,True,True,312,1,,True
+6492,timer and referee,True,True,721,2,time,True
+6493,timer and referee,True,True,747,2,time,True
+6494,timer and referee,False,False,-1,3,time time,False
+6495,timer and referee,True,True,322,1,,True
+6496,timer and referee,True,True,351,1,,True
+6497,timer and referee,True,True,267,1,,True
+6498,timer and referee,True,True,756,2,time,True
+6499,timer and referee,True,True,248,1,,True

@@ -1,0 +1,7 @@
+cache/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+/episode.png
+.DS_Store

@@ -1,0 +1,901 @@
+seed,when,ever,kept,first,tries,reasons,claims_done
+6000,gripper and referee,False,False,-1,4,time missed missed,False
+6001,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6002,gripper and referee,False,False,-1,5,time dropped missed dropped,False
+6003,gripper and referee,True,True,363,1,,True
+6004,gripper and referee,False,False,-1,5,time missed missed missed,False
+6005,gripper and referee,False,False,-1,5,missed time dropped missed,False
+6006,gripper and referee,False,False,-1,6,missed dropped missed missed missed,False
+6007,gripper and referee,False,False,-1,5,missed time missed missed,False
+6008,gripper and referee,False,False,-1,5,dropped time missed dropped,False
+6009,gripper and referee,False,False,-1,4,time missed missed,False
+6010,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6011,gripper and referee,False,False,-1,4,time missed missed,False
+6012,gripper and referee,False,False,-1,5,time missed missed missed,False
+6013,gripper and referee,True,False,389,5,time missed missed missed,False
+6014,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6015,gripper and referee,False,False,-1,4,time dropped missed,False
+6016,gripper and referee,False,False,-1,7,missed missed dropped dropped dropped dropped,False
+6017,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6018,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6019,gripper and referee,False,False,-1,6,dropped missed missed missed dropped,False
+6020,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6021,gripper and referee,True,False,295,5,time dropped dropped dropped,False
+6022,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6023,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6024,gripper and referee,False,False,-1,5,time missed missed missed,False
+6025,gripper and referee,False,False,-1,5,dropped missed missed dropped,False
+6026,gripper and referee,False,False,-1,5,time missed missed missed,False
+6027,gripper and referee,False,False,-1,5,time missed missed missed,False
+6028,gripper and referee,False,False,-1,5,missed missed missed missed,False
+6029,gripper and referee,False,False,-1,7,missed missed dropped dropped dropped dropped,False
+6030,gripper and referee,False,False,-1,7,dropped missed missed dropped missed dropped,False
+6031,gripper and referee,True,False,346,5,time missed missed missed,False
+6032,gripper and referee,True,False,336,5,time missed missed missed,False
+6033,gripper and referee,False,False,-1,5,dropped dropped missed missed,False
+6034,gripper and referee,True,False,311,5,time missed missed dropped,False
+6035,gripper and referee,False,False,-1,4,dropped time dropped,False
+6036,gripper and referee,True,False,356,5,time missed dropped dropped,False
+6037,gripper and referee,False,False,-1,6,dropped dropped missed dropped missed,False
+6038,gripper and referee,False,False,-1,5,time dropped dropped missed,False
+6039,gripper and referee,True,False,389,4,time dropped dropped,False
+6040,gripper and referee,True,False,383,5,time missed dropped missed,False
+6041,gripper and referee,False,False,-1,4,time missed missed,False
+6042,gripper and referee,True,False,413,5,time dropped missed dropped,False
+6043,gripper and referee,False,False,-1,6,dropped missed missed dropped dropped,False
+6044,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6045,gripper and referee,False,False,-1,7,missed missed missed dropped missed missed,False
+6046,gripper and referee,False,False,-1,5,time missed missed missed,False
+6047,gripper and referee,False,False,-1,4,time missed dropped,False
+6048,gripper and referee,False,False,-1,4,dropped time missed,False
+6049,gripper and referee,True,False,668,4,dropped time missed,False
+6050,gripper and referee,False,False,-1,5,dropped missed missed missed,False
+6051,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6052,gripper and referee,True,False,378,5,time dropped missed missed,False
+6053,gripper and referee,False,False,-1,5,time missed missed missed,False
+6054,gripper and referee,True,False,630,5,missed time missed missed,False
+6055,gripper and referee,False,False,-1,7,missed dropped dropped dropped missed dropped,False
+6056,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6057,gripper and referee,False,False,-1,5,time missed missed missed,False
+6058,gripper and referee,False,False,-1,5,missed dropped time missed,False
+6059,gripper and referee,True,False,574,5,time missed dropped dropped,False
+6060,gripper and referee,False,False,-1,5,dropped dropped dropped dropped,False
+6061,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6062,gripper and referee,False,False,-1,5,time missed missed missed,False
+6063,gripper and referee,False,False,-1,5,time missed missed missed,False
+6064,gripper and referee,True,False,320,5,time missed missed missed,False
+6065,gripper and referee,False,False,-1,4,dropped time dropped,False
+6066,gripper and referee,True,True,332,1,,True
+6067,gripper and referee,True,False,410,5,time dropped missed missed,False
+6068,gripper and referee,False,False,-1,4,time missed missed,False
+6069,gripper and referee,False,False,-1,5,dropped time dropped missed,False
+6070,gripper and referee,False,False,-1,5,time dropped dropped missed,False
+6071,gripper and referee,True,True,315,1,,True
+6072,gripper and referee,False,False,-1,4,time dropped missed,False
+6073,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6074,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6075,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6076,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6077,gripper and referee,True,True,346,1,,True
+6078,gripper and referee,True,False,352,5,time dropped missed missed,False
+6079,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6080,gripper and referee,False,False,-1,5,missed dropped dropped missed,False
+6081,gripper and referee,False,False,-1,4,time missed missed,False
+6082,gripper and referee,True,False,291,5,time missed missed dropped,False
+6083,gripper and referee,True,False,394,5,time missed dropped missed,False
+6084,gripper and referee,True,True,280,1,,True
+6085,gripper and referee,False,False,-1,4,time missed missed,False
+6086,gripper and referee,False,False,-1,5,time missed missed missed,False
+6087,gripper and referee,False,False,-1,5,time missed missed missed,False
+6088,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6089,gripper and referee,False,False,-1,5,dropped dropped missed missed,False
+6090,gripper and referee,True,False,345,5,time missed missed missed,False
+6091,gripper and referee,True,False,379,5,time missed missed missed,False
+6092,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6093,gripper and referee,True,True,659,2,dropped,True
+6094,gripper and referee,False,False,-1,5,time dropped dropped missed,False
+6095,gripper and referee,True,False,419,5,time missed missed missed,False
+6096,gripper and referee,True,False,326,5,time missed dropped missed,False
+6097,gripper and referee,False,False,-1,5,missed missed missed missed,False
+6098,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6099,gripper and referee,False,False,-1,6,dropped missed missed dropped dropped,False
+6100,gripper and referee,True,False,373,5,time missed missed missed,False
+6101,gripper and referee,True,True,658,2,dropped,True
+6102,gripper and referee,False,False,-1,4,missed dropped dropped,False
+6103,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6104,gripper and referee,False,False,-1,5,dropped missed missed missed,False
+6105,gripper and referee,False,False,-1,4,time time missed,False
+6106,gripper and referee,False,False,-1,5,time dropped dropped missed,False
+6107,gripper and referee,True,False,282,5,time missed missed dropped,False
+6108,gripper and referee,False,False,-1,7,dropped missed dropped missed dropped missed,False
+6109,gripper and referee,True,False,420,5,time missed dropped missed,False
+6110,gripper and referee,False,False,-1,5,time missed missed missed,False
+6111,gripper and referee,False,False,-1,4,time missed missed,False
+6112,gripper and referee,False,False,-1,7,missed dropped dropped dropped dropped dropped,False
+6113,gripper and referee,True,False,351,5,time missed dropped missed,False
+6114,gripper and referee,False,False,-1,7,dropped dropped dropped dropped dropped dropped,False
+6115,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6116,gripper and referee,True,False,303,5,time missed missed missed,False
+6117,gripper and referee,False,False,-1,4,time missed missed,False
+6118,gripper and referee,False,False,-1,4,time dropped missed,False
+6119,gripper and referee,False,False,-1,7,missed missed missed missed missed missed,False
+6120,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6121,gripper and referee,False,False,-1,7,dropped dropped missed dropped missed missed,False
+6122,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6123,gripper and referee,False,False,-1,5,missed time dropped missed,False
+6124,gripper and referee,False,False,-1,5,missed time dropped missed,False
+6125,gripper and referee,False,False,-1,4,time dropped missed,False
+6126,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6127,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6128,gripper and referee,False,False,-1,5,time missed missed missed,False
+6129,gripper and referee,False,False,-1,6,missed dropped missed missed missed,False
+6130,gripper and referee,True,False,328,5,time dropped missed missed,False
+6131,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6132,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6133,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6134,gripper and referee,False,False,-1,5,time missed missed missed,False
+6135,gripper and referee,True,False,658,4,dropped time missed,False
+6136,gripper and referee,False,False,-1,7,missed dropped dropped dropped dropped dropped,False
+6137,gripper and referee,True,False,387,5,time dropped missed missed,False
+6138,gripper and referee,False,False,-1,5,dropped missed missed missed,False
+6139,gripper and referee,False,False,-1,4,dropped time dropped,False
+6140,gripper and referee,True,False,354,5,time missed dropped dropped,False
+6141,gripper and referee,False,False,-1,5,time missed missed missed,False
+6142,gripper and referee,False,False,-1,5,dropped time dropped dropped,False
+6143,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6144,gripper and referee,False,False,-1,5,time missed missed missed,False
+6145,gripper and referee,False,False,-1,5,time missed missed missed,False
+6146,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6147,gripper and referee,False,False,-1,4,time missed dropped,False
+6148,gripper and referee,True,False,295,5,time missed missed missed,False
+6149,gripper and referee,True,False,370,5,time dropped dropped missed,False
+6150,gripper and referee,False,False,-1,7,missed dropped dropped dropped dropped dropped,False
+6151,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6152,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6153,gripper and referee,False,False,-1,5,time missed missed missed,False
+6154,gripper and referee,False,False,-1,5,dropped dropped missed missed,False
+6155,gripper and referee,False,False,-1,4,time dropped missed,False
+6156,gripper and referee,True,True,268,1,,True
+6157,gripper and referee,False,False,-1,5,time missed missed missed,False
+6158,gripper and referee,True,True,370,1,,True
+6159,gripper and referee,True,False,695,5,dropped time dropped dropped,False
+6160,gripper and referee,False,False,-1,6,dropped missed missed dropped missed,False
+6161,gripper and referee,False,False,-1,5,dropped dropped dropped missed,False
+6162,gripper and referee,False,False,-1,4,time missed missed,False
+6163,gripper and referee,False,False,-1,4,time dropped dropped,False
+6164,gripper and referee,False,False,-1,4,time missed missed,False
+6165,gripper and referee,False,False,-1,5,time missed missed missed,False
+6166,gripper and referee,False,False,-1,5,missed time dropped dropped,False
+6167,gripper and referee,True,False,283,5,time dropped missed missed,False
+6168,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6169,gripper and referee,False,False,-1,5,dropped time missed missed,False
+6170,gripper and referee,False,False,-1,4,dropped time missed,False
+6171,gripper and referee,False,False,-1,5,dropped missed missed missed,False
+6172,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6173,gripper and referee,False,False,-1,5,time missed missed missed,False
+6174,gripper and referee,True,False,376,5,time missed missed missed,False
+6175,gripper and referee,False,False,-1,4,time missed missed,False
+6176,gripper and referee,False,False,-1,4,time missed missed,False
+6177,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6178,gripper and referee,False,False,-1,7,missed dropped dropped dropped dropped dropped,False
+6179,gripper and referee,True,False,300,5,time dropped missed missed,False
+6180,gripper and referee,True,False,328,5,time missed dropped missed,False
+6181,gripper and referee,False,False,-1,6,missed missed missed missed missed,False
+6182,gripper and referee,False,False,-1,5,time missed missed missed,False
+6183,gripper and referee,True,False,604,5,time dropped missed missed,False
+6184,gripper and referee,False,False,-1,5,dropped dropped missed missed,False
+6185,gripper and referee,True,False,327,5,time dropped dropped dropped,False
+6186,gripper and referee,False,False,-1,7,missed dropped dropped dropped dropped dropped,False
+6187,gripper and referee,True,False,339,5,time missed missed missed,False
+6188,gripper and referee,False,False,-1,6,dropped dropped missed missed missed,False
+6189,gripper and referee,True,False,636,5,dropped time missed dropped,False
+6190,gripper and referee,False,False,-1,5,dropped missed missed missed,False
+6191,gripper and referee,False,False,-1,5,time missed missed missed,False
+6192,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6193,gripper and referee,False,False,-1,6,dropped missed missed dropped missed,False
+6194,gripper and referee,False,False,-1,5,dropped missed missed missed,False
+6195,gripper and referee,False,False,-1,6,missed missed missed missed missed,False
+6196,gripper and referee,True,False,347,5,time missed missed dropped,False
+6197,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6198,gripper and referee,False,False,-1,6,dropped missed dropped missed dropped,False
+6199,gripper and referee,True,False,328,5,time missed missed missed,False
+6200,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6201,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6202,gripper and referee,False,False,-1,4,time missed missed,False
+6203,gripper and referee,False,False,-1,4,time missed missed,False
+6204,gripper and referee,False,False,-1,7,missed missed dropped missed dropped missed,False
+6205,gripper and referee,False,False,-1,5,time missed missed missed,False
+6206,gripper and referee,False,False,-1,4,missed time dropped,False
+6207,gripper and referee,False,False,-1,5,time missed missed missed,False
+6208,gripper and referee,False,False,-1,5,time missed missed missed,False
+6209,gripper and referee,False,False,-1,4,time dropped missed,False
+6210,gripper and referee,True,False,368,5,time dropped missed missed,False
+6211,gripper and referee,False,False,-1,5,dropped time dropped dropped,False
+6212,gripper and referee,False,False,-1,6,dropped missed dropped missed dropped,False
+6213,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6214,gripper and referee,True,False,351,5,time missed missed missed,False
+6215,gripper and referee,True,False,350,5,time dropped missed dropped,False
+6216,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6217,gripper and referee,False,False,-1,7,missed missed missed missed missed missed,False
+6218,gripper and referee,False,False,-1,4,time dropped missed,False
+6219,gripper and referee,False,False,-1,5,dropped time missed dropped,False
+6220,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6221,gripper and referee,False,False,-1,4,time missed missed,False
+6222,gripper and referee,False,False,-1,5,time missed missed missed,False
+6223,gripper and referee,False,False,-1,5,dropped missed dropped missed,False
+6224,gripper and referee,True,False,354,5,time missed missed dropped,False
+6225,gripper and referee,False,False,-1,5,dropped time missed missed,False
+6226,gripper and referee,False,False,-1,5,time missed missed missed,False
+6227,gripper and referee,False,False,-1,6,missed dropped dropped dropped dropped,False
+6228,gripper and referee,True,False,422,5,time missed missed missed,False
+6229,gripper and referee,False,False,-1,5,time missed missed missed,False
+6230,gripper and referee,False,False,-1,4,dropped dropped time,False
+6231,gripper and referee,False,False,-1,4,dropped dropped time,False
+6232,gripper and referee,False,False,-1,5,dropped dropped missed missed,False
+6233,gripper and referee,True,False,269,5,time dropped missed dropped,False
+6234,gripper and referee,True,False,626,5,dropped time missed missed,False
+6235,gripper and referee,False,False,-1,4,dropped time missed,False
+6236,gripper and referee,False,False,-1,5,time dropped dropped missed,False
+6237,gripper and referee,False,False,-1,4,time missed missed,False
+6238,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6239,gripper and referee,False,False,-1,4,time missed missed,False
+6240,gripper and referee,True,False,283,5,time missed missed missed,False
+6241,gripper and referee,False,False,-1,6,missed missed dropped dropped dropped,False
+6242,gripper and referee,False,False,-1,5,dropped time missed dropped,False
+6243,gripper and referee,False,False,-1,5,dropped time dropped missed,False
+6244,gripper and referee,False,False,-1,5,time missed dropped missed,False
+6245,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6246,gripper and referee,True,False,417,5,time dropped missed missed,False
+6247,gripper and referee,False,False,-1,5,dropped time missed missed,False
+6248,gripper and referee,False,False,-1,4,time missed missed,False
+6249,gripper and referee,False,False,-1,5,time missed missed missed,False
+6250,gripper and referee,True,True,323,1,,True
+6251,gripper and referee,True,False,686,5,dropped time missed missed,False
+6252,gripper and referee,True,True,348,1,,True
+6253,gripper and referee,False,False,-1,4,dropped time dropped,False
+6254,gripper and referee,False,False,-1,5,time missed missed missed,False
+6255,gripper and referee,True,False,318,5,time missed missed missed,False
+6256,gripper and referee,True,False,277,5,time missed missed missed,False
+6257,gripper and referee,False,False,-1,7,missed dropped dropped dropped dropped dropped,False
+6258,gripper and referee,False,False,-1,5,time missed missed dropped,False
+6259,gripper and referee,False,False,-1,7,missed missed missed missed dropped missed,False
+6260,gripper and referee,True,False,366,5,time dropped missed dropped,False
+6261,gripper and referee,False,False,-1,5,time missed missed missed,False
+6262,gripper and referee,False,False,-1,5,dropped time dropped missed,False
+6263,gripper and referee,False,False,-1,5,time missed missed missed,False
+6264,gripper and referee,False,False,-1,5,time missed missed missed,False
+6265,gripper and referee,True,False,1115,5,dropped time dropped missed,False
+6266,gripper and referee,True,True,368,1,,True
+6267,gripper and referee,False,False,-1,4,dropped time dropped,False
+6268,gripper and referee,True,True,336,1,,True
+6269,gripper and referee,True,False,272,5,time missed missed missed,False
+6270,gripper and referee,False,False,-1,4,time missed dropped,False
+6271,gripper and referee,False,False,-1,4,time dropped missed,False
+6272,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6273,gripper and referee,False,False,-1,7,dropped missed missed dropped dropped dropped,False
+6274,gripper and referee,False,False,-1,4,time missed missed,False
+6275,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6276,gripper and referee,False,False,-1,5,time missed missed missed,False
+6277,gripper and referee,False,False,-1,4,time missed missed,False
+6278,gripper and referee,False,False,-1,5,time missed missed missed,False
+6279,gripper and referee,False,False,-1,7,dropped missed dropped dropped dropped dropped,False
+6280,gripper and referee,False,False,-1,5,time missed missed missed,False
+6281,gripper and referee,False,False,-1,4,time dropped dropped,False
+6282,gripper and referee,True,False,411,5,time dropped missed missed,False
+6283,gripper and referee,False,False,-1,4,dropped dropped missed,False
+6284,gripper and referee,True,False,662,4,dropped time missed,False
+6285,gripper and referee,False,False,-1,5,dropped time missed missed,False
+6286,gripper and referee,False,False,-1,5,time dropped missed missed,False
+6287,gripper and referee,False,False,-1,7,dropped dropped missed missed missed missed,False
+6288,gripper and referee,False,False,-1,5,time dropped dropped missed,False
+6289,gripper and referee,True,False,324,5,time missed missed missed,False
+6290,gripper and referee,True,True,318,1,,True
+6291,gripper and referee,True,True,350,1,,True
+6292,gripper and referee,True,False,342,5,time missed missed missed,False
+6293,gripper and referee,False,False,-1,4,time missed missed,False
+6294,gripper and referee,False,False,-1,5,time missed missed missed,False
+6295,gripper and referee,False,False,-1,4,time missed missed,False
+6296,gripper and referee,False,False,-1,5,missed time missed dropped,False
+6297,gripper and referee,False,False,-1,5,time missed missed missed,False
+6298,gripper and referee,False,False,-1,6,dropped missed missed missed missed,False
+6299,gripper and referee,False,False,-1,4,missed time missed,False
+6000,never,True,False,483,1,,False
+6001,never,True,False,892,1,,False
+6002,never,False,False,-1,1,,False
+6003,never,True,False,363,1,,False
+6004,never,False,False,-1,1,,False
+6005,never,False,False,-1,1,,False
+6006,never,False,False,-1,1,,False
+6007,never,False,False,-1,1,,False
+6008,never,False,False,-1,1,,False
+6009,never,False,False,-1,1,,False
+6010,never,False,False,-1,1,,False
+6011,never,False,False,-1,1,,False
+6012,never,False,False,-1,1,,False
+6013,never,True,False,389,1,,False
+6014,never,False,False,-1,1,,False
+6015,never,False,False,-1,1,,False
+6016,never,False,False,-1,1,,False
+6017,never,False,False,-1,1,,False
+6018,never,False,False,-1,1,,False
+6019,never,False,False,-1,1,,False
+6020,never,False,False,-1,1,,False
+6021,never,True,False,295,1,,False
+6022,never,True,False,412,1,,False
+6023,never,False,False,-1,1,,False
+6024,never,False,False,-1,1,,False
+6025,never,False,False,-1,1,,False
+6026,never,False,False,-1,1,,False
+6027,never,False,False,-1,1,,False
+6028,never,False,False,-1,1,,False
+6029,never,False,False,-1,1,,False
+6030,never,False,False,-1,1,,False
+6031,never,True,False,346,1,,False
+6032,never,True,False,336,1,,False
+6033,never,False,False,-1,1,,False
+6034,never,True,False,311,1,,False
+6035,never,False,False,-1,1,,False
+6036,never,True,False,356,1,,False
+6037,never,False,False,-1,1,,False
+6038,never,False,False,-1,1,,False
+6039,never,True,False,389,1,,False
+6040,never,True,False,383,1,,False
+6041,never,False,False,-1,1,,False
+6042,never,False,False,-1,1,,False
+6043,never,False,False,-1,1,,False
+6044,never,False,False,-1,1,,False
+6045,never,False,False,-1,1,,False
+6046,never,False,False,-1,1,,False
+6047,never,False,False,-1,1,,False
+6048,never,False,False,-1,1,,False
+6049,never,False,False,-1,1,,False
+6050,never,False,False,-1,1,,False
+6051,never,False,False,-1,1,,False
+6052,never,True,False,378,1,,False
+6053,never,False,False,-1,1,,False
+6054,never,False,False,-1,1,,False
+6055,never,False,False,-1,1,,False
+6056,never,False,False,-1,1,,False
+6057,never,False,False,-1,1,,False
+6058,never,False,False,-1,1,,False
+6059,never,True,False,425,1,,False
+6060,never,False,False,-1,1,,False
+6061,never,False,False,-1,1,,False
+6062,never,False,False,-1,1,,False
+6063,never,False,False,-1,1,,False
+6064,never,True,False,320,1,,False
+6065,never,False,False,-1,1,,False
+6066,never,True,False,332,1,,False
+6067,never,True,False,401,1,,False
+6068,never,False,False,-1,1,,False
+6069,never,False,False,-1,1,,False
+6070,never,False,False,-1,1,,False
+6071,never,True,False,315,1,,False
+6072,never,False,False,-1,1,,False
+6073,never,False,False,-1,1,,False
+6074,never,False,False,-1,1,,False
+6075,never,False,False,-1,1,,False
+6076,never,False,False,-1,1,,False
+6077,never,True,False,346,1,,False
+6078,never,True,False,352,1,,False
+6079,never,False,False,-1,1,,False
+6080,never,False,False,-1,1,,False
+6081,never,False,False,-1,1,,False
+6082,never,True,True,291,1,,False
+6083,never,True,True,394,1,,False
+6084,never,True,False,280,1,,False
+6085,never,False,False,-1,1,,False
+6086,never,False,False,-1,1,,False
+6087,never,False,False,-1,1,,False
+6088,never,False,False,-1,1,,False
+6089,never,False,False,-1,1,,False
+6090,never,True,False,345,1,,False
+6091,never,True,False,379,1,,False
+6092,never,False,False,-1,1,,False
+6093,never,False,False,-1,1,,False
+6094,never,False,False,-1,1,,False
+6095,never,False,False,-1,1,,False
+6096,never,True,False,326,1,,False
+6097,never,False,False,-1,1,,False
+6098,never,False,False,-1,1,,False
+6099,never,False,False,-1,1,,False
+6100,never,True,False,373,1,,False
+6101,never,False,False,-1,1,,False
+6102,never,False,False,-1,1,,False
+6103,never,False,False,-1,1,,False
+6104,never,False,False,-1,1,,False
+6105,never,True,False,412,1,,False
+6106,never,False,False,-1,1,,False
+6107,never,True,False,282,1,,False
+6108,never,False,False,-1,1,,False
+6109,never,False,False,-1,1,,False
+6110,never,False,False,-1,1,,False
+6111,never,False,False,-1,1,,False
+6112,never,False,False,-1,1,,False
+6113,never,True,False,351,1,,False
+6114,never,False,False,-1,1,,False
+6115,never,False,False,-1,1,,False
+6116,never,True,False,303,1,,False
+6117,never,False,False,-1,1,,False
+6118,never,False,False,-1,1,,False
+6119,never,False,False,-1,1,,False
+6120,never,False,False,-1,1,,False
+6121,never,False,False,-1,1,,False
+6122,never,False,False,-1,1,,False
+6123,never,False,False,-1,1,,False
+6124,never,False,False,-1,1,,False
+6125,never,False,False,-1,1,,False
+6126,never,False,False,-1,1,,False
+6127,never,False,False,-1,1,,False
+6128,never,False,False,-1,1,,False
+6129,never,False,False,-1,1,,False
+6130,never,True,False,328,1,,False
+6131,never,False,False,-1,1,,False
+6132,never,False,False,-1,1,,False
+6133,never,False,False,-1,1,,False
+6134,never,False,False,-1,1,,False
+6135,never,False,False,-1,1,,False
+6136,never,False,False,-1,1,,False
+6137,never,True,False,387,1,,False
+6138,never,False,False,-1,1,,False
+6139,never,False,False,-1,1,,False
+6140,never,True,False,354,1,,False
+6141,never,False,False,-1,1,,False
+6142,never,False,False,-1,1,,False
+6143,never,False,False,-1,1,,False
+6144,never,False,False,-1,1,,False
+6145,never,False,False,-1,1,,False
+6146,never,False,False,-1,1,,False
+6147,never,False,False,-1,1,,False
+6148,never,True,False,295,1,,False
+6149,never,True,False,370,1,,False
+6150,never,False,False,-1,1,,False
+6151,never,False,False,-1,1,,False
+6152,never,False,False,-1,1,,False
+6153,never,False,False,-1,1,,False
+6154,never,False,False,-1,1,,False
+6155,never,True,False,899,1,,False
+6156,never,True,False,268,1,,False
+6157,never,False,False,-1,1,,False
+6158,never,True,False,370,1,,False
+6159,never,False,False,-1,1,,False
+6160,never,False,False,-1,1,,False
+6161,never,False,False,-1,1,,False
+6162,never,False,False,-1,1,,False
+6163,never,False,False,-1,1,,False
+6164,never,False,False,-1,1,,False
+6165,never,False,False,-1,1,,False
+6166,never,False,False,-1,1,,False
+6167,never,True,False,283,1,,False
+6168,never,False,False,-1,1,,False
+6169,never,False,False,-1,1,,False
+6170,never,False,False,-1,1,,False
+6171,never,False,False,-1,1,,False
+6172,never,False,False,-1,1,,False
+6173,never,False,False,-1,1,,False
+6174,never,True,False,376,1,,False
+6175,never,False,False,-1,1,,False
+6176,never,False,False,-1,1,,False
+6177,never,False,False,-1,1,,False
+6178,never,False,False,-1,1,,False
+6179,never,True,False,300,1,,False
+6180,never,True,False,328,1,,False
+6181,never,False,False,-1,1,,False
+6182,never,False,False,-1,1,,False
+6183,never,True,False,400,1,,False
+6184,never,False,False,-1,1,,False
+6185,never,True,False,327,1,,False
+6186,never,False,False,-1,1,,False
+6187,never,True,False,339,1,,False
+6188,never,False,False,-1,1,,False
+6189,never,False,False,-1,1,,False
+6190,never,False,False,-1,1,,False
+6191,never,False,False,-1,1,,False
+6192,never,False,False,-1,1,,False
+6193,never,False,False,-1,1,,False
+6194,never,False,False,-1,1,,False
+6195,never,False,False,-1,1,,False
+6196,never,True,False,347,1,,False
+6197,never,False,False,-1,1,,False
+6198,never,False,False,-1,1,,False
+6199,never,True,False,328,1,,False
+6200,never,False,False,-1,1,,False
+6201,never,False,False,-1,1,,False
+6202,never,False,False,-1,1,,False
+6203,never,False,False,-1,1,,False
+6204,never,False,False,-1,1,,False
+6205,never,False,False,-1,1,,False
+6206,never,False,False,-1,1,,False
+6207,never,False,False,-1,1,,False
+6208,never,False,False,-1,1,,False
+6209,never,False,False,-1,1,,False
+6210,never,True,False,368,1,,False
+6211,never,False,False,-1,1,,False
+6212,never,False,False,-1,1,,False
+6213,never,False,False,-1,1,,False
+6214,never,True,False,351,1,,False
+6215,never,True,False,350,1,,False
+6216,never,False,False,-1,1,,False
+6217,never,False,False,-1,1,,False
+6218,never,False,False,-1,1,,False
+6219,never,False,False,-1,1,,False
+6220,never,False,False,-1,1,,False
+6221,never,False,False,-1,1,,False
+6222,never,True,False,482,1,,False
+6223,never,False,False,-1,1,,False
+6224,never,True,False,354,1,,False
+6225,never,False,False,-1,1,,False
+6226,never,False,False,-1,1,,False
+6227,never,False,False,-1,1,,False
+6228,never,True,False,413,1,,False
+6229,never,False,False,-1,1,,False
+6230,never,False,False,-1,1,,False
+6231,never,False,False,-1,1,,False
+6232,never,False,False,-1,1,,False
+6233,never,True,False,269,1,,False
+6234,never,False,False,-1,1,,False
+6235,never,False,False,-1,1,,False
+6236,never,False,False,-1,1,,False
+6237,never,False,False,-1,1,,False
+6238,never,False,False,-1,1,,False
+6239,never,False,False,-1,1,,False
+6240,never,True,False,283,1,,False
+6241,never,False,False,-1,1,,False
+6242,never,False,False,-1,1,,False
+6243,never,False,False,-1,1,,False
+6244,never,False,False,-1,1,,False
+6245,never,False,False,-1,1,,False
+6246,never,False,False,-1,1,,False
+6247,never,False,False,-1,1,,False
+6248,never,False,False,-1,1,,False
+6249,never,False,False,-1,1,,False
+6250,never,True,False,323,1,,False
+6251,never,False,False,-1,1,,False
+6252,never,True,False,348,1,,False
+6253,never,False,False,-1,1,,False
+6254,never,True,False,501,1,,False
+6255,never,True,False,318,1,,False
+6256,never,True,False,277,1,,False
+6257,never,False,False,-1,1,,False
+6258,never,False,False,-1,1,,False
+6259,never,False,False,-1,1,,False
+6260,never,True,False,366,1,,False
+6261,never,False,False,-1,1,,False
+6262,never,False,False,-1,1,,False
+6263,never,False,False,-1,1,,False
+6264,never,True,False,679,1,,False
+6265,never,False,False,-1,1,,False
+6266,never,True,False,368,1,,False
+6267,never,False,False,-1,1,,False
+6268,never,True,False,336,1,,False
+6269,never,True,False,272,1,,False
+6270,never,False,False,-1,1,,False
+6271,never,False,False,-1,1,,False
+6272,never,False,False,-1,1,,False
+6273,never,False,False,-1,1,,False
+6274,never,False,False,-1,1,,False
+6275,never,False,False,-1,1,,False
+6276,never,False,False,-1,1,,False
+6277,never,False,False,-1,1,,False
+6278,never,False,False,-1,1,,False
+6279,never,False,False,-1,1,,False
+6280,never,False,False,-1,1,,False
+6281,never,False,False,-1,1,,False
+6282,never,True,False,415,1,,False
+6283,never,False,False,-1,1,,False
+6284,never,False,False,-1,1,,False
+6285,never,False,False,-1,1,,False
+6286,never,False,False,-1,1,,False
+6287,never,False,False,-1,1,,False
+6288,never,False,False,-1,1,,False
+6289,never,True,False,324,1,,False
+6290,never,True,True,318,1,,False
+6291,never,True,False,350,1,,False
+6292,never,True,True,342,1,,False
+6293,never,False,False,-1,1,,False
+6294,never,True,False,412,1,,False
+6295,never,False,False,-1,1,,False
+6296,never,False,False,-1,1,,False
+6297,never,False,False,-1,1,,False
+6298,never,False,False,-1,1,,False
+6299,never,False,False,-1,1,,False
+6000,timer and referee,False,False,-1,3,time time,False
+6001,timer and referee,False,False,-1,3,time time,False
+6002,timer and referee,False,False,-1,3,time time,False
+6003,timer and referee,True,True,363,1,,True
+6004,timer and referee,False,False,-1,3,time time,False
+6005,timer and referee,False,False,-1,3,time time,False
+6006,timer and referee,False,False,-1,3,time time,False
+6007,timer and referee,False,False,-1,3,time time,False
+6008,timer and referee,False,False,-1,3,time time,False
+6009,timer and referee,False,False,-1,3,time time,False
+6010,timer and referee,False,False,-1,3,time time,False
+6011,timer and referee,False,False,-1,3,time time,False
+6012,timer and referee,False,False,-1,3,time time,False
+6013,timer and referee,True,False,389,3,time time,False
+6014,timer and referee,False,False,-1,3,time time,False
+6015,timer and referee,False,False,-1,3,time time,False
+6016,timer and referee,False,False,-1,3,time time,False
+6017,timer and referee,False,False,-1,3,time time,False
+6018,timer and referee,False,False,-1,3,time time,False
+6019,timer and referee,False,False,-1,3,time time,False
+6020,timer and referee,False,False,-1,3,time time,False
+6021,timer and referee,True,False,295,3,time time,False
+6022,timer and referee,False,False,-1,3,time time,False
+6023,timer and referee,False,False,-1,3,time time,False
+6024,timer and referee,False,False,-1,3,time time,False
+6025,timer and referee,False,False,-1,3,time time,False
+6026,timer and referee,False,False,-1,3,time time,False
+6027,timer and referee,False,False,-1,3,time time,False
+6028,timer and referee,False,False,-1,3,time time,False
+6029,timer and referee,False,False,-1,3,time time,False
+6030,timer and referee,False,False,-1,3,time time,False
+6031,timer and referee,True,False,346,3,time time,False
+6032,timer and referee,True,False,336,3,time time,False
+6033,timer and referee,False,False,-1,3,time time,False
+6034,timer and referee,True,False,311,3,time time,False
+6035,timer and referee,False,False,-1,3,time time,False
+6036,timer and referee,True,False,356,3,time time,False
+6037,timer and referee,False,False,-1,3,time time,False
+6038,timer and referee,False,False,-1,3,time time,False
+6039,timer and referee,True,False,389,3,time time,False
+6040,timer and referee,True,False,383,3,time time,False
+6041,timer and referee,False,False,-1,3,time time,False
+6042,timer and referee,True,False,413,3,time time,False
+6043,timer and referee,False,False,-1,3,time time,False
+6044,timer and referee,False,False,-1,3,time time,False
+6045,timer and referee,False,False,-1,3,time time,False
+6046,timer and referee,False,False,-1,3,time time,False
+6047,timer and referee,False,False,-1,3,time time,False
+6048,timer and referee,False,False,-1,3,time time,False
+6049,timer and referee,False,False,-1,3,time time,False
+6050,timer and referee,False,False,-1,3,time time,False
+6051,timer and referee,False,False,-1,3,time time,False
+6052,timer and referee,True,False,378,3,time time,False
+6053,timer and referee,False,False,-1,3,time time,False
+6054,timer and referee,False,False,-1,3,time time,False
+6055,timer and referee,False,False,-1,3,time time,False
+6056,timer and referee,False,False,-1,3,time time,False
+6057,timer and referee,False,False,-1,3,time time,False
+6058,timer and referee,False,False,-1,3,time time,False
+6059,timer and referee,True,False,574,3,time time,False
+6060,timer and referee,False,False,-1,3,time time,False
+6061,timer and referee,False,False,-1,3,time time,False
+6062,timer and referee,False,False,-1,3,time time,False
+6063,timer and referee,False,False,-1,3,time time,False
+6064,timer and referee,True,False,320,3,time time,False
+6065,timer and referee,False,False,-1,3,time time,False
+6066,timer and referee,True,True,332,1,,True
+6067,timer and referee,True,False,410,3,time time,False
+6068,timer and referee,False,False,-1,3,time time,False
+6069,timer and referee,False,False,-1,3,time time,False
+6070,timer and referee,False,False,-1,3,time time,False
+6071,timer and referee,True,True,315,1,,True
+6072,timer and referee,False,False,-1,3,time time,False
+6073,timer and referee,False,False,-1,3,time time,False
+6074,timer and referee,False,False,-1,3,time time,False
+6075,timer and referee,False,False,-1,3,time time,False
+6076,timer and referee,False,False,-1,3,time time,False
+6077,timer and referee,True,True,346,1,,True
+6078,timer and referee,True,False,352,3,time time,False
+6079,timer and referee,False,False,-1,3,time time,False
+6080,timer and referee,False,False,-1,3,time time,False
+6081,timer and referee,False,False,-1,3,time time,False
+6082,timer and referee,True,False,291,3,time time,False
+6083,timer and referee,True,False,394,3,time time,False
+6084,timer and referee,True,True,280,1,,True
+6085,timer and referee,False,False,-1,3,time time,False
+6086,timer and referee,False,False,-1,3,time time,False
+6087,timer and referee,False,False,-1,3,time time,False
+6088,timer and referee,False,False,-1,3,time time,False
+6089,timer and referee,False,False,-1,3,time time,False
+6090,timer and referee,True,False,345,3,time time,False
+6091,timer and referee,True,False,379,3,time time,False
+6092,timer and referee,False,False,-1,3,time time,False
+6093,timer and referee,False,False,-1,3,time time,False
+6094,timer and referee,False,False,-1,3,time time,False
+6095,timer and referee,True,False,419,3,time time,False
+6096,timer and referee,True,False,326,3,time time,False
+6097,timer and referee,False,False,-1,3,time time,False
+6098,timer and referee,False,False,-1,3,time time,False
+6099,timer and referee,False,False,-1,3,time time,False
+6100,timer and referee,True,False,373,3,time time,False
+6101,timer and referee,False,False,-1,3,time time,False
+6102,timer and referee,False,False,-1,3,time time,False
+6103,timer and referee,False,False,-1,3,time time,False
+6104,timer and referee,False,False,-1,3,time time,False
+6105,timer and referee,False,False,-1,3,time time,False
+6106,timer and referee,False,False,-1,3,time time,False
+6107,timer and referee,True,False,282,3,time time,False
+6108,timer and referee,False,False,-1,3,time time,False
+6109,timer and referee,True,False,420,3,time time,False
+6110,timer and referee,False,False,-1,3,time time,False
+6111,timer and referee,False,False,-1,3,time time,False
+6112,timer and referee,False,False,-1,3,time time,False
+6113,timer and referee,True,False,351,3,time time,False
+6114,timer and referee,False,False,-1,3,time time,False
+6115,timer and referee,False,False,-1,3,time time,False
+6116,timer and referee,True,False,303,3,time time,False
+6117,timer and referee,False,False,-1,3,time time,False
+6118,timer and referee,False,False,-1,3,time time,False
+6119,timer and referee,False,False,-1,3,time time,False
+6120,timer and referee,False,False,-1,3,time time,False
+6121,timer and referee,False,False,-1,3,time time,False
+6122,timer and referee,False,False,-1,3,time time,False
+6123,timer and referee,False,False,-1,3,time time,False
+6124,timer and referee,False,False,-1,3,time time,False
+6125,timer and referee,False,False,-1,3,time time,False
+6126,timer and referee,False,False,-1,3,time time,False
+6127,timer and referee,False,False,-1,3,time time,False
+6128,timer and referee,False,False,-1,3,time time,False
+6129,timer and referee,False,False,-1,3,time time,False
+6130,timer and referee,True,False,328,3,time time,False
+6131,timer and referee,False,False,-1,3,time time,False
+6132,timer and referee,False,False,-1,3,time time,False
+6133,timer and referee,False,False,-1,3,time time,False
+6134,timer and referee,False,False,-1,3,time time,False
+6135,timer and referee,False,False,-1,3,time time,False
+6136,timer and referee,False,False,-1,3,time time,False
+6137,timer and referee,True,False,387,3,time time,False
+6138,timer and referee,False,False,-1,3,time time,False
+6139,timer and referee,False,False,-1,3,time time,False
+6140,timer and referee,True,False,354,3,time time,False
+6141,timer and referee,False,False,-1,3,time time,False
+6142,timer and referee,False,False,-1,3,time time,False
+6143,timer and referee,False,False,-1,3,time time,False
+6144,timer and referee,False,False,-1,3,time time,False
+6145,timer and referee,False,False,-1,3,time time,False
+6146,timer and referee,False,False,-1,3,time time,False
+6147,timer and referee,False,False,-1,3,time time,False
+6148,timer and referee,True,False,295,3,time time,False
+6149,timer and referee,True,False,370,3,time time,False
+6150,timer and referee,False,False,-1,3,time time,False
+6151,timer and referee,False,False,-1,3,time time,False
+6152,timer and referee,False,False,-1,3,time time,False
+6153,timer and referee,False,False,-1,3,time time,False
+6154,timer and referee,False,False,-1,3,time time,False
+6155,timer and referee,False,False,-1,3,time time,False
+6156,timer and referee,True,True,268,1,,True
+6157,timer and referee,False,False,-1,3,time time,False
+6158,timer and referee,True,True,370,1,,True
+6159,timer and referee,False,False,-1,3,time time,False
+6160,timer and referee,False,False,-1,3,time time,False
+6161,timer and referee,False,False,-1,3,time time,False
+6162,timer and referee,False,False,-1,3,time time,False
+6163,timer and referee,False,False,-1,3,time time,False
+6164,timer and referee,False,False,-1,3,time time,False
+6165,timer and referee,False,False,-1,3,time time,False
+6166,timer and referee,False,False,-1,3,time time,False
+6167,timer and referee,True,False,283,3,time time,False
+6168,timer and referee,False,False,-1,3,time time,False
+6169,timer and referee,False,False,-1,3,time time,False
+6170,timer and referee,False,False,-1,3,time time,False
+6171,timer and referee,False,False,-1,3,time time,False
+6172,timer and referee,False,False,-1,3,time time,False
+6173,timer and referee,False,False,-1,3,time time,False
+6174,timer and referee,True,False,376,3,time time,False
+6175,timer and referee,False,False,-1,3,time time,False
+6176,timer and referee,False,False,-1,3,time time,False
+6177,timer and referee,False,False,-1,3,time time,False
+6178,timer and referee,False,False,-1,3,time time,False
+6179,timer and referee,True,False,300,3,time time,False
+6180,timer and referee,True,False,328,3,time time,False
+6181,timer and referee,False,False,-1,3,time time,False
+6182,timer and referee,False,False,-1,3,time time,False
+6183,timer and referee,True,False,604,3,time time,False
+6184,timer and referee,False,False,-1,3,time time,False
+6185,timer and referee,True,False,327,3,time time,False
+6186,timer and referee,False,False,-1,3,time time,False
+6187,timer and referee,True,False,339,3,time time,False
+6188,timer and referee,False,False,-1,3,time time,False
+6189,timer and referee,False,False,-1,3,time time,False
+6190,timer and referee,False,False,-1,3,time time,False
+6191,timer and referee,False,False,-1,3,time time,False
+6192,timer and referee,False,False,-1,3,time time,False
+6193,timer and referee,False,False,-1,3,time time,False
+6194,timer and referee,False,False,-1,3,time time,False
+6195,timer and referee,False,False,-1,3,time time,False
+6196,timer and referee,True,False,347,3,time time,False
+6197,timer and referee,False,False,-1,3,time time,False
+6198,timer and referee,False,False,-1,3,time time,False
+6199,timer and referee,True,False,328,3,time time,False
+6200,timer and referee,False,False,-1,3,time time,False
+6201,timer and referee,False,False,-1,3,time time,False
+6202,timer and referee,False,False,-1,3,time time,False
+6203,timer and referee,False,False,-1,3,time time,False
+6204,timer and referee,False,False,-1,3,time time,False
+6205,timer and referee,False,False,-1,3,time time,False
+6206,timer and referee,False,False,-1,3,time time,False
+6207,timer and referee,False,False,-1,3,time time,False
+6208,timer and referee,False,False,-1,3,time time,False
+6209,timer and referee,False,False,-1,3,time time,False
+6210,timer and referee,True,False,368,3,time time,False
+6211,timer and referee,False,False,-1,3,time time,False
+6212,timer and referee,False,False,-1,3,time time,False
+6213,timer and referee,False,False,-1,3,time time,False
+6214,timer and referee,True,False,351,3,time time,False
+6215,timer and referee,True,False,350,3,time time,False
+6216,timer and referee,False,False,-1,3,time time,False
+6217,timer and referee,False,False,-1,3,time time,False
+6218,timer and referee,False,False,-1,3,time time,False
+6219,timer and referee,False,False,-1,3,time time,False
+6220,timer and referee,False,False,-1,3,time time,False
+6221,timer and referee,False,False,-1,3,time time,False
+6222,timer and referee,False,False,-1,3,time time,False
+6223,timer and referee,False,False,-1,3,time time,False
+6224,timer and referee,True,False,354,3,time time,False
+6225,timer and referee,False,False,-1,3,time time,False
+6226,timer and referee,False,False,-1,3,time time,False
+6227,timer and referee,False,False,-1,3,time time,False
+6228,timer and referee,True,False,422,3,time time,False
+6229,timer and referee,False,False,-1,3,time time,False
+6230,timer and referee,False,False,-1,3,time time,False
+6231,timer and referee,True,False,731,3,time time,False
+6232,timer and referee,False,False,-1,3,time time,False
+6233,timer and referee,True,False,269,3,time time,False
+6234,timer and referee,False,False,-1,3,time time,False
+6235,timer and referee,False,False,-1,3,time time,False
+6236,timer and referee,False,False,-1,3,time time,False
+6237,timer and referee,False,False,-1,3,time time,False
+6238,timer and referee,False,False,-1,3,time time,False
+6239,timer and referee,False,False,-1,3,time time,False
+6240,timer and referee,True,False,283,3,time time,False
+6241,timer and referee,False,False,-1,3,time time,False
+6242,timer and referee,False,False,-1,3,time time,False
+6243,timer and referee,False,False,-1,3,time time,False
+6244,timer and referee,False,False,-1,3,time time,False
+6245,timer and referee,False,False,-1,3,time time,False
+6246,timer and referee,True,False,417,3,time time,False
+6247,timer and referee,False,False,-1,3,time time,False
+6248,timer and referee,False,False,-1,3,time time,False
+6249,timer and referee,False,False,-1,3,time time,False
+6250,timer and referee,True,True,323,1,,True
+6251,timer and referee,False,False,-1,3,time time,False
+6252,timer and referee,True,True,348,1,,True
+6253,timer and referee,False,False,-1,3,time time,False
+6254,timer and referee,False,False,-1,3,time time,False
+6255,timer and referee,True,False,318,3,time time,False
+6256,timer and referee,True,False,277,3,time time,False
+6257,timer and referee,False,False,-1,3,time time,False
+6258,timer and referee,False,False,-1,3,time time,False
+6259,timer and referee,False,False,-1,3,time time,False
+6260,timer and referee,True,False,366,3,time time,False
+6261,timer and referee,False,False,-1,3,time time,False
+6262,timer and referee,False,False,-1,3,time time,False
+6263,timer and referee,False,False,-1,3,time time,False
+6264,timer and referee,False,False,-1,3,time time,False
+6265,timer and referee,False,False,-1,3,time time,False
+6266,timer and referee,True,True,368,1,,True
+6267,timer and referee,False,False,-1,3,time time,False
+6268,timer and referee,True,True,336,1,,True
+6269,timer and referee,True,False,272,3,time time,False
+6270,timer and referee,False,False,-1,3,time time,False
+6271,timer and referee,False,False,-1,3,time time,False
+6272,timer and referee,False,False,-1,3,time time,False
+6273,timer and referee,False,False,-1,3,time time,False
+6274,timer and referee,False,False,-1,3,time time,False
+6275,timer and referee,False,False,-1,3,time time,False
+6276,timer and referee,False,False,-1,3,time time,False
+6277,timer and referee,False,False,-1,3,time time,False
+6278,timer and referee,False,False,-1,3,time time,False
+6279,timer and referee,False,False,-1,3,time time,False
+6280,timer and referee,False,False,-1,3,time time,False
+6281,timer and referee,False,False,-1,3,time time,False
+6282,timer and referee,True,False,411,3,time time,False
+6283,timer and referee,False,False,-1,3,time time,False
+6284,timer and referee,True,False,726,3,time time,False
+6285,timer and referee,False,False,-1,3,time time,False
+6286,timer and referee,False,False,-1,3,time time,False
+6287,timer and referee,False,False,-1,3,time time,False
+6288,timer and referee,False,False,-1,3,time time,False
+6289,timer and referee,True,False,324,3,time time,False
+6290,timer and referee,True,True,318,1,,True
+6291,timer and referee,True,True,350,1,,True
+6292,timer and referee,True,False,342,3,time time,False
+6293,timer and referee,False,False,-1,3,time time,False
+6294,timer and referee,False,False,-1,3,time time,False
+6295,timer and referee,False,False,-1,3,time time,False
+6296,timer and referee,False,False,-1,3,time time,False
+6297,timer and referee,False,False,-1,3,time time,False
+6298,timer and referee,False,False,-1,3,time time,False
+6299,timer and referee,False,False,-1,3,time time,False

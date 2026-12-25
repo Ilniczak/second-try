@@ -1,0 +1,162 @@
+dataset,episode,seconds,why
+AK51/so100_test5,0,10.0,robot never moves
+Abiam77/so101_cube_color,1,24.9,robot never moves
+AdithyaRajendran/so101_grab_brain_t2_x10,2238,15.1,robot never moves
+AdithyaRajendran/so101_grab_brain_t2_x10,2409,17.8,robot never moves
+Artefacts/shape-sorting-so101-30fps,65,0.3,shorter than a second
+Artefacts/shape-sorting-so101-30fps,73,0.2,shorter than a second
+Artefacts/shape-sorting-so101-30fps,117,0.4,shorter than a second
+BobBobbson/so100_First_Gripper_Test,21,17.9,robot never moves
+Chaenn/so101_cube_pnp_real_0908,86,0.6,shorter than a second
+Congying1112/so100_place_blue_bottle_with_single_camera,5,19.8,gripper never moves
+Cornito/so101_tea2,100,5.2,robot never moves
+DanqingZ/so100_test_pick_green_5,52,19.9,robot never moves
+DavidYeh0709/so100_david_0610_3,1,0.0,shorter than a second
+DavidYeh0709/so100_david_0610_3,2,5.0,ends before any grasp
+Deason11/so100_test_pick_and_place_50,36,6.1,gripper never moves
+DorayakiLin/so100_pick_cube_in_box,20,5.4,robot never moves
+Embodied-AI-6/blue_so101_color_blocks_10ep_v1_20260526_175604,2,7.0,gripper never moves
+HITHY/so100_strawberry,8,4.1,robot never moves
+HITHY/so100_strawberry,136,5.9,robot never moves
+HITHY/so100_strawberry,152,3.4,robot never moves
+Ityl/so100_recording2,2,0.0,shorter than a second
+Jiafei1224/so100_test7,16,14.9,robot never moves
+LeRobot-worldwide-hackathon/338-GripperForce-so101cubetocup,51,2.2,robot never moves
+M3thRocks/so101_test13,25,0.0,shorter than a second
+M3thRocks/so101_test13,32,0.0,shorter than a second
+M3thRocks/so101_test13,39,0.0,shorter than a second
+M3thRocks/so101_test2,30,0.0,shorter than a second
+M3thRocks/so101_test2,33,0.0,shorter than a second
+M3thRocks/so101_test2,43,0.0,shorter than a second
+M3thRocks/so101_test2,46,0.0,shorter than a second
+Micksavioz/so100_test,10,6.3,ends before any grasp
+Micksavioz/so100_test,33,6.3,ends before any grasp
+Odog16/so100_cube_drop_pick_v1,10,0.0,shorter than a second
+Odog16/so100_cube_drop_pick_v1,14,0.0,shorter than a second
+Odog16/so100_test_2.1,12,0.0,shorter than a second
+Odog16/so100_test_2.1,18,0.0,shorter than a second
+Odog16/so100_test_2.1,22,0.0,shorter than a second
+QiGuaiOu/so100_test_v2,36,14.7,robot never moves
+ReubenLim/so101_ball_in_cup,22,1.5,robot never moves
+Rorschach4153/so101_30_fold,60,6.3,robot never moves
+Samisaliveagain/so101_wm,39,19.9,ends before any grasp
+Thytu/so101-object-in-box_v0.4-fixed,100,60.0,robot never moves
+Trelis/so100_test2,23,17.7,robot never moves
+VoicAndrei/so100_cubes_noaptea_companiilor_2,5,0.7,shorter than a second
+VoicAndrei/so100_green_blocks,55,6.4,robot never moves
+Yan1205/so100_test,15,0.0,shorter than a second
+Youngermaster/so100_medicamentos,114,0.6,shorter than a second
+ZGGZZG/so100_drop0,11,9.1,gripper never moves
+ZGGZZG/so100_drop0,20,2.1,robot never moves
+ZHUZHUXIADDD/so100_test113,15,1.4,ends before any grasp
+Zekai-Chen/bi_so101_fold_towel_merged_r1,495,26.4,robot never moves
+andy309/so100_0313_no_wrist_camera,1,0.0,shorter than a second
+angle2001/so100_test_0512_3,0,1.7,gripper never moves
+angle2001/so100_test_0512_7,0,0.1,shorter than a second
+anvilbot-patrickhhh/SO101_PickAndPlace_front_wrist,30,15.0,ends before any grasp
+anvilbot-patrickhhh/SO101_PickAndPlace_front_wrist,36,15.0,ends before any grasp
+anvilbot-patrickhhh/SO101_PickAndPlace_front_wrist,41,15.0,ends before any grasp
+apayan/so100_dice4,26,2.8,robot never moves
+apayan/so100_key4,12,0.0,shorter than a second
+arulloomba/so100_test_trimmed15,0,1.7,gripper never moves
+bjb7/so101_berm_build_test_1,36,0.0,shorter than a second
+bjb7/so101_berm_build_test_1,38,0.0,shorter than a second
+bjb7/so101_berm_build_test_1,43,0.0,shorter than a second
+boyangs235/so100-Put_square_into_area,55,0.0,shorter than a second
+brcg3/so101_test,52,3.1,robot never moves
+brcg3/so101_test_2,51,5.0,robot never moves
+burgalon/so100_test,52,2.0,robot never moves
+bursomi/so101_test,6,0.0,shorter than a second
+charleyong/so100_y_cube,41,19.8,gripper never moves
+danaaubakirova/svla_so100_task5_v3_clean,23,1.7,robot never moves
+denys1912/so101_cube_in_box_v2_20260803_193625,9,2.6,robot never moves
+djkesu/so100_test,20,15.0,ends before any grasp
+djkesu/so100_test,28,15.0,gripper never moves
+douzi999/so100_test_24,12,0.0,shorter than a second
+douzi999/so100_test_25,20,0.0,shorter than a second
+fljjoin/so100_test12,0,19.9,gripper never moves
+fljjoin/so100_test12,51,19.9,robot never moves
+goodoil/so100_pickplace,1,29.9,gripper never moves
+hamidkaloorazi/so100_bi_5s_gab_green_t,889,7.0,robot never moves
+hamidkaloorazi/so100_bi_5s_gab_green_t,941,7.0,robot never moves
+hirosan6595/so101_kodensha,0,6.5,robot never moves
+hrhraj/so100_lego_figure_with_boxes,8,19.9,robot never moves
+inkoziev/so101_approach_v12e,1262,2.8,ends before any grasp
+inkoziev/so101_approach_v13a,1721,5.7,ends before any grasp
+jackyckhsu98/so100_test39,18,0.0,shorter than a second
+jchun/so100_cleaning_20250524_161038,14,0.0,shorter than a second
+jlitch/so100multicam3,1,0.0,shorter than a second
+jlitch/so100multicam3,3,0.0,shorter than a second
+juni3227/so100_test_005_practice,44,1.9,robot never moves
+kaiyuwu010/so100_test_1,12,8.5,gripper never moves
+legion1581/sclab-so101-1,31,1.8,robot never moves
+lerobot/svla_so100_sorting,8,11.3,robot never moves
+lerobot/svla_so100_sorting,23,1.7,robot never moves
+lerobot/svla_so100_stacking,20,0.0,shorter than a second
+lerobot/svla_so100_stacking,37,0.5,shorter than a second
+lerobot/svla_so100_stacking,38,0.9,shorter than a second
+lerobot/svla_so100_stacking,39,14.5,robot never moves
+lerobot/svla_so100_stacking,55,4.7,robot never moves
+liamlau/svla_so100_sorting,8,11.3,robot never moves
+lichtphyz/so101_block_to_bin_v3,101,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,102,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,103,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,105,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,106,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,107,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,108,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,110,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,111,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,112,11.9,robot never moves
+lichtphyz/so101_block_to_bin_v3,113,11.9,robot never moves
+lipsop/so101-block-in-bin-100ep,26,26.8,ends before any grasp
+lirislab/so100_demo,7,0.8,shorter than a second
+lirislab/so100_demo,16,0.0,shorter than a second
+love3165303/so100_pick5,47,5.4,robot never moves
+lqjTuT/so100_test3,1,0.0,shorter than a second
+luriss/so100_pick_and_place_box_task_0430,25,4.5,robot never moves
+lzh123123/so100_test2,12,0.8,shorter than a second
+m1b/so100_bluelego,43,1.8,robot never moves
+maitereo/so100_bag_placement_20250426,3,0.0,shorter than a second
+maitereo/so100_bag_placement_20250426,30,0.0,shorter than a second
+maitereo/so100_bag_placement_20250426,36,0.0,shorter than a second
+masato-ka/so100_nlact_block_instruct_v3,94,19.9,robot never moves
+masato-ka/so100_nlact_block_instruct_v3,100,20.0,robot never moves
+masato-ka/so100_nlact_block_instruct_v3,106,19.9,robot never moves
+masato-ka/so100_nlact_block_instruct_v3,112,19.8,robot never moves
+maux/so100_test,4,29.9,ends before any grasp
+mfyu/so101_white_box_nums_20,13,0.0,shorter than a second
+nguyen-v/so100_rotate_red_button,5,7.2,gripper never moves
+nikodembartnik/so101_pencil_holder_2,12,2.6,robot never moves
+nikodembartnik/so101_pencil_holder_merged,212,2.6,robot never moves
+nikodembartnik/so101_pencil_holder_merged,353,17.7,gripper never moves
+noraabk/so101-goat-picking-v1,31,0.0,shorter than a second
+pangdingjack/so100_test_new10,10,6.1,robot never moves
+pbvr/so101_test002,42,0.0,shorter than a second
+pbvr/so101_test002,189,0.2,shorter than a second
+pranavsaroha/so100_carrot_4,21,2.0,robot never moves
+pranavsaroha/so100_legos4,54,4.4,robot never moves
+pranavsaroha/so100_legos4,57,3.0,robot never moves
+pranavsaroha/so100_squishy2colors_2_new,30,1.9,robot never moves
+produc-xuan/so100_guess-who_24_new,6,9.5,ends before any grasp
+produc-xuan/so100_guess-who_24_new,7,9.4,ends before any grasp
+robot98101/so100_group20,12,15.0,robot never moves
+robot98101/so100_group20,14,15.0,robot never moves
+roboticshack/team2-guess_who_so100,60,6.8,gripper never moves
+roboticshack/team2-guess_who_so100,80,7.8,gripper never moves
+rs545837/so100_test,21,18.4,ends before any grasp
+shimazukosen/so101_record_2,20,14.7,ends before any grasp
+shreyasgite/so100_base_env,52,2.5,robot never moves
+sihyun77/so100_test77_2,43,0.0,shorter than a second
+vasco281204/so101-stack-blocks-failure-correction,0,3.8,ends before any grasp
+vraiRobotLab/so101-mm-blue-cube-blue-box-cartesian-2026-07-30,81,6.3,ends before any grasp
+vraiRobotLab/so101-mm-blue-cube-blue-box-combined-2026-07-30,81,6.3,ends before any grasp
+wantobcm/so101_box2bowl,76,16.2,robot never moves
+wcode/so100_put_pen_50,25,30.0,robot never moves
+weedmo/bimanual_so100_dataset_1,5,0.9,shorter than a second
+wefio/so101_test,49,27.9,gripper never moves
+woosugi/so101_plate_pick_50,5,57.2,robot never moves
+woosugi/so101_plate_pick_50,10,51.1,robot never moves
+xhaka3456/so100_test_0404,18,19.5,robot never moves
+youliangtan/so101-table-cleanup,24,0.1,shorter than a second
+yuz1wan/so100_fold_0227_2,4,0.0,shorter than a second

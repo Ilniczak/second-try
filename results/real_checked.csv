@@ -1,0 +1,41 @@
+number,dataset,episode,detector,seen_by_eye,note
+0,ndelgado/so101_dataset,36,hold,object in the hand,
+1,Mwuqiu/so100_point_first_0422,2,hold,unclear,a pen seems to stay in the hand all the time
+2,Taka-Hashimoto/so101_glue_dataset,21,hold,object in the hand,
+3,masato-ka/so100_nlact_block_instruct_v2,25,hold,object in the hand,
+4,denys1912/so101_cube_in_box_v2_20260803_193625,7,hold,object in the hand,
+5,slowturtle99/so100_dataset_2,202,hold,object in the hand,
+6,fbeltrao/so101_unplug_cable_2,13,hold,object in the hand,
+7,gmm0820/so100_test5,12,hold,object in the hand,
+8,zzzlamb/so100_test2_clean,51,hold,object in the hand,
+9,AK51/so100_test4,36,hold,object in the hand,
+10,ZibinDong/so100_grab_screwdriver,14,hold,object in the hand,
+11,muchan23/so100_test,7,hold,nothing in the hand,the arm rests after the work
+12,rsundaraws/so101_arm1_fixedspot_trim,45,hold,object in the hand,
+13,labme/so101_multicameras,5,no hold,object in the hand,cherry tomato
+14,samsitol/so100_PnPfixed,2,hold,object in the hand,
+15,littledragon/so101_sock_stowing2,27,no hold,object in the hand,sock
+16,jackyckhsu98/so100_test39,22,hold,object in the hand,
+17,daikw/so100_test2,2,hold,object in the hand,
+18,sixpigs1/so100_pick_cube_in_box,93,hold,object in the hand,
+19,VoicAndrei/so100_banana_to_plate_only,50,hold,object in the hand,
+20,love3165303/so100_pick_ball_colors3,68,hold,object in the hand,
+21,yingliu-data/so101_da_pinchi,8,no hold,object in the hand,marker
+22,mldev19/so100_brick,51,hold,object in the hand,
+23,vraiRobotLab/so101-mm-blue-cube-blue-box-cartesian-2026-07-30,123,hold,object in the hand,
+24,DUDU9527/so100_test10,3,hold,object in the hand,
+25,chrvngr/so101_grab,7,hold,object in the hand,
+26,Rorschach4153/so101_60_new,72,hold,object in the hand,
+27,kivod/so100_cam2,40,hold,object in the hand,
+28,samanthalhy/so100_test_3,44,hold,object in the hand,
+29,HAEILx/IsaacLab_so101_multiobject_language,1130,hold,object in the hand,"a simulation, not counted"
+30,GreenAvocado92/so100_pickplace_30,15,hold,object in the hand,
+31,Norman94/so101_test,12,hold,unclear,hand not visible
+32,ReubenLim/bimanual-so100-right-pick-tape,5,no hold,unclear,"two arms in the picture, only one recorded"
+33,Mohamedal/so100_put_bananda_bowl_newda,2,hold,object in the hand,
+34,Mwuqiu/so100_pointit_0422,23,hold,unclear,a pen seems to stay in the hand all the time
+35,DanqingZ/so100_test_pick_green_5,52,no hold,nothing in the hand,the arm rests
+36,luriss/so100_pick_and_place_box_task_0502,5,hold,object in the hand,
+37,khanhnd61/so101-multi-task-clean,4,no hold,object in the hand,cup held by its thin wall
+38,kivod/so100_test2,49,hold,object in the hand,
+39,fanfengping/so100_20250404_30_01,15,hold,no video,
