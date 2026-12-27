@@ -1,5 +1,7 @@
 # Second try
 
+[![tests](https://github.com/Ilniczak/second-try/actions/workflows/tests.yml/badge.svg)](https://github.com/Ilniczak/second-try/actions/workflows/tests.yml)
+
 A robot trained by imitation closes its hand on nothing and keeps going, carefully carrying air. It has no idea that
 the grasp failed, although its own gripper knows: fingers that hold something stop before they reach the position they were told to reach.
 
